@@ -1,0 +1,23 @@
+# Optional tools, pinned with their SHA-256 (checked after download).
+# kind|dest (under Tools/)|file name in .dl/|url|sha256
+#   zip  = archive unpacked into dest (a single top-level folder is flattened)
+#   file = downloaded as-is into dest/<file name>
+#   xz   = .xz stream decompressed into dest/<file name without .xz>
+# Versions pinned on 2026-11-17.
+zip|node|node.zip|https://nodejs.org/dist/v24.22.3/node-v24.22.3-win-x64.zip|e612af99f626ab415ea225af6bce5c971feb448cb5cae250bb1c3fa50c5f7d9f
+zip|rizin|rizin.zip|https://github.com/rizinorg/rizin/releases/download/v0.9.1/rizin-windows-shared64-v0.9.1.zip|45ffa004e26653eaee8d262b8e6eeae09402a7d319c1f20a2ba794bd6af1cc28
+file|jadx-mcp|jadx-headless-mcp.jar|https://github.com/1013503897/jadx-headless-mcp/releases/download/v0.7.1/jadx-headless-mcp-0.7.1-all.jar|6e5eacf500b64292bfb73c49797c1958f6ee44646e43e868039ae7feb573ff75
+zip|imhex|imhex.zip|https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-Portable-x86_64.zip|32520e57712894bc8304c4b01553223e7dda25852326184f99dfd72a09a80187
+zip|dnspy|dnspy.zip|https://github.com/dnSpyEx/dnSpy/releases/download/v6.6.0/dnSpy-net-win64.zip|8ed48f165dc355e869f3a0037ad4f9216147f995a5ae0258b296eeef1f73aab0
+xz|frida-server|frida-server.exe.xz|https://github.com/frida/frida/releases/download/17.26.4/frida-server-17.26.4-windows-x86_64.exe.xz|f86e886525aab81d406a8ee84abced0f9f6f307155420fe35fafc22a096d2684
+# Sysinternals: always the current build from Microsoft (no fixed version, so no checksum).
+# Downloaded on your machine from Microsoft; never shipped with Velium.
+zip|sysinternals|sysinternals-procmon.zip|https://download.sysinternals.com/files/ProcessMonitor.zip|-
+zip|sysinternals|sysinternals-procexp.zip|https://download.sysinternals.com/files/ProcessExplorer.zip|-
+zip|sysinternals|sysinternals-autoruns.zip|https://download.sysinternals.com/files/Autoruns.zip|-
+zip|sysinternals|sysinternals-sigcheck.zip|https://download.sysinternals.com/files/Sigcheck.zip|-
+zip|sysinternals|sysinternals-strings.zip|https://download.sysinternals.com/files/Strings.zip|-
+zip|sysinternals|sysinternals-tcpview.zip|https://download.sysinternals.com/files/TCPView.zip|-
+zip|sysinternals|sysinternals-handle.zip|https://download.sysinternals.com/files/Handle.zip|-
+zip|sysinternals|sysinternals-listdlls.zip|https://download.sysinternals.com/files/ListDlls.zip|-
+zip|sysinternals|sysinternals-vmmap.zip|https://download.sysinternals.com/files/VMMap.zip|-

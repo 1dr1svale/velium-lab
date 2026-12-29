@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "unknowncheats": {
+      "type": "stdio",
+      "command": "Tools\\venvs\\mcp-uc\\Scripts\\python.exe",
+      "args": [
+        "Integrations\\uc-mcp\\server.py"
+      ],
+      "env": {
+        "UC_DATA_DIR": "Integrations\\uc-mcp\\data",
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

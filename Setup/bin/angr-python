@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+LAB="$(cd "$(dirname "$0")/../.." && pwd)"
+exec "$LAB/Tools/venvs/angr/Scripts/python.exe" "$@"

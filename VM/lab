@@ -1,0 +1,4 @@
+#!/bin/sh
+# Wrapper for bash (Git Bash / opencode): ./lab <command> [args]  -> JSON on stdout
+here="$(cd "$(dirname "$0")" && pwd -W)"
+exec powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$here/lab.ps1" "$@"

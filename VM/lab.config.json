@@ -1,0 +1,43 @@
+{
+  "vmName": "KLab",
+  "vmDir": "Machines\\KLab\\Virtual Hard Disks",
+  "isoDir": "Images",
+  "imageIndex": 0,
+  "imagePreference": ["Enterprise", "Pro", "Education"],
+  "cpuCount": 4,
+  "memoryGB": 4,
+  "diskGB": 40,
+  "keyboard": "040c:0000040c",
+  "locale": "fr-FR",
+  "timezone": "Romance Standard Time",
+
+  "guest": {
+    "computerName": "KLAB",
+    "user": "lab",
+    "password": "lab",
+    "testDir": "C:\\Tests"
+  },
+
+  "network": {
+    "switchName": "KLabSwitch",
+    "natName": "KLabNAT",
+    "hostIp": "192.168.250.1",
+    "guestIp": "192.168.250.10",
+    "prefixLength": 24,
+    "guestInternet": true,
+    "dns": "1.1.1.1"
+  },
+
+  "kdnet": {
+    "enabled": true,
+    "port": 50000,
+    "key": "klab1.klab2.klab3.klab4",
+    "brokerPort": 50555
+  },
+
+  "debuggersDir": "C:\\Program Files (x86)\\Windows Kits\\10\\Debuggers\\x64",
+  "python": "python",
+  "symbolCache": "symbols",
+  "extraSymbolPaths": ["shared\\symbols"],
+  "cleanSnapshot": "clean"
+}

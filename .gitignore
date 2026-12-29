@@ -1,0 +1,43 @@
+# --- Toolchain tierce : téléchargée, jamais redistribuée
+Tools/*
+!Tools/README.md
+
+# --- VM : disques, ISO, logs, dumps, caches de symboles
+VM/Images/*
+VM/Machines/*
+VM/Artifacts/*
+VM/symbols/*
+VM/vm.config.local.json
+
+# --- Généré par machine (chemins absolus)
+opencode.json
+.mcp.json
+.codex/
+.claude/skills/
+.agents/skills/
+
+# --- Secrets et sessions
+Integrations/uc-mcp/data/
+
+# --- Investigations : restent privées, seuls les squelettes sont partagés
+Projects/*
+!Projects/README.md
+!Projects/INDEX.md
+!Projects/_Template/
+Reports/*
+!Reports/README.md
+Resources/Examples/*/build/
+
+# --- Scratch
+Workspace/*
+!Workspace/README.md
+
+# --- Téléchargements / caches
+.dl/
+
+# --- Bruit
+__pycache__/
+.pytest_cache/
+.opencode/node_modules/
+.opencode/package-lock.json
+.opencode/bun.lock

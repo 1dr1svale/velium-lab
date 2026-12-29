@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+LAB="$(cd "$(dirname "$0")/../.." && pwd)"
+exec "$LAB/Tools/jdk/bin/java.exe" -jar "$LAB/Tools/java-tools/vineflower.jar" "$@"

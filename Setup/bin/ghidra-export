@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+LAB="$(cd "$(dirname "$0")/../.." && pwd)"
+. "$LAB/env.sh"
+exec "$LAB/Tools/venvs/re/Scripts/python.exe" "$LAB/Setup/scripts/ghidra_export.py" "$@"

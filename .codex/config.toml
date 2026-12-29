@@ -1,0 +1,35 @@
+# >>> lab (MCP servers - paths relative to the lab folder, resolved from its root)
+[mcp_servers.ghidra]
+command = "Tools\\venvs\\mcp-ghidra\\Scripts\\pyghidra-mcp.exe"
+args = ["--transport", "stdio", "--project-path", "Workspace\\ghidra-projects\\mcp", "--project-name", "lab"]
+startup_timeout_sec = 180
+tool_timeout_sec = 900
+
+[mcp_servers.ghidra.env]
+GHIDRA_INSTALL_DIR = "Tools\\ghidra"
+JAVA_HOME = "Tools\\jdk"
+
+[mcp_servers.radare2]
+command = "Tools\\radare2\\bin\\r2mcp.exe"
+args = ["-d", "pdg"]
+tool_timeout_sec = 600
+
+[mcp_servers.radare2.env]
+SLEIGHHOME = "Tools\\radare2\\share\\r2ghidra_sleigh"
+
+[mcp_servers.frida]
+command = "Tools\\venvs\\mcp-frida\\Scripts\\frida-mcp.exe"
+startup_timeout_sec = 60
+tool_timeout_sec = 600
+
+[mcp_servers.unknowncheats]
+command = "Tools\\venvs\\mcp-uc\\Scripts\\python.exe"
+args = ["Integrations\\uc-mcp\\server.py"]
+startup_timeout_sec = 60
+tool_timeout_sec = 600
+
+[mcp_servers.unknowncheats.env]
+UC_DATA_DIR = "Integrations\\uc-mcp\\data"
+PYTHONIOENCODING = "utf-8"
+
+# <<< lab

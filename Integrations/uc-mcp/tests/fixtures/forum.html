@@ -1,0 +1,3498 @@
+<!DOCTYPE html>
+<html dir="ltr" lang="en-US">
+<head>
+<base href="https://www.unknowncheats.me/forum/">
+<meta http-equiv="Content-Type" content="text/html; charset=ISO-8859-1">
+<meta name="generator" content="vBulletin">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="keywords" content="game hacks, game cheats, free game hacks, cheat downloads, game hacking, game modding, cheat injector, game mods, hack tools, wallhack, esp cheats, undetected cheats, aimbot, modding community, hack downloads, anti-cheat bypass, cheat software, game tutorials, cheat guides, game hack forum, game cheat tools, cheat source code">
+
+    
+        
+            <meta name="description" content="Technical discussion on anti-cheat methods including memory manipulation, kernel hooking, code obfuscation, packet editing, and hardware spoofing.">
+            <meta property="og:description" content="Technical discussion on anti-cheat methods including memory manipulation, kernel hooking, code obfuscation, packet editing, and hardware spoofing.">
+        
+        <meta property="og:url" content="https://www.unknowncheats.me/forum/anti-cheat-research/">
+        <meta property="og:locale" content="en_US">
+        <meta property="og:type" content="article">
+        <meta property="article:section" content="Anti-Cheat Research">
+        <meta property="og:site_name" content="UnKnoWnCheaTs">
+        <meta property="og:title" content="Anti-Cheat Research Hacks & Cheats - UnKnoWnCheaTs">
+        <meta property="og:image" content="https://www.unknowncheats.me/forum/ambience/misc/embed_small.png">
+        <link rel="canonical" href="https://www.unknowncheats.me/forum/anti-cheat-research/">
+    
+
+
+<link rel="icon" href="https://www.unknowncheats.me/favicon.ico" type="image/x-icon">
+<!-- CSS Stylesheet -->
+<style type="text/css" id="vbulletin_css">
+@import url("clientscript/vbulletin_css/style-ca48acdb-00033.css");
+</style>
+<link rel="stylesheet" type="text/css" href="https://www.unknowncheats.me/forum/clientscript/vbulletin_important.css?v=387" />
+<!-- / CSS Stylesheet -->
+<script src="clientscript/yui/yahoo-dom-event/yahoo-dom-event.js?v=387"></script><script src="clientscript/yui/connection/connection-min.js?v=387"></script>
+<script>
+<!--
+var SESSIONURL = "s=9de163253dbed483e1c48b9f8c329381&";var SECURITYTOKEN = "guest";var IMGDIR_MISC = "ambience/misc";var vb_disable_ajax = parseInt("0", 10);
+// -->
+</script>
+<script src="clientscript/vbulletin_global.js?v=387"></script>
+<script type="text/javascript" src="clientscript/vbulletin_menu.js?v=387"></script>
+
+	<link rel="alternate" type="application/rss+xml" title="UnKnoWnCheaTs - Multiplayer Game Hacking and Cheats RSS Feed" href="https://www.unknowncheats.me/forum/external.php?type=RSS2">
+	
+		<link rel="alternate" type="application/rss+xml" title="UnKnoWnCheaTs - Multiplayer Game Hacking and Cheats - Anti-Cheat Research - RSS Feed" href="https://www.unknowncheats.me/forum/external.php?type=RSS2&amp;forumids=185">
+	
+
+
+<!-- dnr -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T6SKJV5F');</script>
+<!-- / dnr -->
+<script>if(location.hostname!="un"+"know"+"nche"+"ats."+"me"&&location.hostname!="www"+".unkno"+"wnch"+"eats."+"me"&&location.hostname!="webcache.googleusercontent.com"){location.href="htt"+"ps:"+"//ww"+"w.unkn"+"ownc"+"heat"+"s.me";}</script><script src="//www.unknowncheats.me/forum/clientscript/uc_imageresizer.js"></script>
+<style>
+<!--
+table.ncode_imageresizer_warning{background:#FFFFE1;color:#000;border:1px solid #CCC;cursor:pointer}table.ncode_imageresizer_warning td{font-size:10px;vertical-align:middle;text-decoration:none}table.ncode_imageresizer_warning td.td1{padding:5px;padding:2px}
+-->
+</style>
+<script>
+<!--
+NcodeImageResizer.MODE='enlarge';NcodeImageResizer.MAXWIDTH=800;NcodeImageResizer.MAXHEIGHT=0;NcodeImageResizer.BBURL='https://www.unknowncheats.me/forum';vbphrase['ncode_imageresizer_warning_small']='Click this bar to view the full image.';vbphrase['ncode_imageresizer_warning_filesize']='This image has been resized. Click this bar to view the full image. The original image is sized %1$sx%2$s and weights %3$sKB.';vbphrase['ncode_imageresizer_warning_no_filesize']='This image has been resized. Click this bar to view the full image. The original image is sized %1$sx%2$s.';vbphrase['ncode_imageresizer_warning_fullsize']='Click this bar to view the small image.';
+//-->
+</script>
+<title>Anti-Cheat Research Hacks & Cheats - UnKnoWnCheaTs</title>
+
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T6SKJV5F"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<table style="background-color: #f7f7f7; width: 100%; margin: 0 auto; border-collapse: collapse;" class="border">
+<tr>   
+<td style="text-align: left; vertical-align: top;">
+
+<table id="headerImage" style="width: 100%; border-collapse: separate; border-spacing: 0;">
+  <tr>
+    
+      <td id="forumbanner" style="height: 159px; text-align: left; vertical-align: top; padding: 0;">
+	<picture>
+	  <source srcset="ambience/misc/forum_banner_mobile.png" media="(max-width: 600px)">
+	  <img id="bannerImage" src="https://www.unknowncheats.me/forum/ambience/misc/forum_banner.png" height="159" width="744" alt="UnknownCheats - Leading the game hacking and cheat development scene since 2000">
+	</picture>
+      </td>
+      <td id="forumbannerx" style="width: 100%; height: 159px; text-align: left; vertical-align: top; padding: 0;">
+	<picture>
+	  <source srcset="ambience/misc/forum_banner_x.png" media="(max-width: 600px)">
+      <img id="bannerRepeat" src="https://www.unknowncheats.me/forum/ambience/misc/forum_banner_x.png" style="width: 100%; height: 159px;" alt="">
+    </picture>
+      </td>
+    
+  </tr>
+</table>
+
+<table id="navbar" style="width: 100%; background-color: #f7f7f7; background-image: url(ambience/misc/ambience_nav_x.png); border: none; border-collapse: separate; border-spacing: 0;">
+<tr>
+<td style="text-align: center; vertical-align: top;">
+<table style="width: 10%; margin: -1px auto; border: none; border-collapse: separate; border-spacing: 0;">
+<tr> 
+
+<td style="width: 48px; height: 25px; vertical-align: top; padding: 0;">
+<a href="//www.unknowncheats.me/forum/portal.php" accesskey="2"><img src="https://www.unknowncheats.me/forum/ambience/misc/ambience_nav_home.png" alt="UnKnoWnCheaTs Game Hacking Portal" width="48" height="25" style="border: 0;"></a>
+</td>
+
+<td style="width: 55px; height: 25px; vertical-align: top; padding: 0;">
+<a href="//www.unknowncheats.me/forum/index.php" accesskey="3"><img src="https://www.unknowncheats.me/forum/ambience/misc/ambience_navi_forum.png" alt="UnKnoWnCheaTs Game Hacking Forum – Cheats, Hacks, and Tutorials" width="55" height="25" style="border: 0;"></a>
+</td>
+
+<td style="width: 75px; height: 25px; vertical-align: top; padding: 0;">
+<a href="//www.unknowncheats.me/forum/downloads.php" accesskey="4"><img src="https://www.unknowncheats.me/forum/ambience/misc/ambience_nav_downloads.png" alt="Download Game Hacks, Cheats and Hacking Tools – UnKnoWnCheaTs" width="75" height="25" style="border: 0;"></a>
+</td>
+
+
+
+
+
+          	
+	  
+
+
+
+
+
+
+ 
+
+<td style="width: 38px; height: 25px; vertical-align: top; padding: 0;">
+<a href="//www.unknowncheats.me/wiki/"><img src="https://www.unknowncheats.me/forum/ambience/misc/ambience_nav_wiki.png" alt="Game Hacking Wiki – Tutorials and Guides on UnKnoWnCheaTs" width="38" height="25" style="border: 0;"></a>
+</td>
+
+<td style="width: 74px; height: 25px; vertical-align: top; padding: 0;">
+<a href="javascript:toggle_dark_theme();"><img src="https://www.unknowncheats.me/forum/ambience/misc/ambience_nav_toggledark.png" alt="Toggle Dark Mode" width="74" height="25" style="border: 0;"></a>
+</td> 
+
+
+<td style="width: 63px; height: 25px; vertical-align: top; padding: 0;">
+<a rel="nofollow" href="//www.unknowncheats.me/forum/register.php"><img src="https://www.unknowncheats.me/forum/ambience/misc/ambience_nav_reg.png" alt="Register at UnKnoWnCheaTs – Join the Greatest Game Hacking Community" width="63" height="25" style="border: 0;"></a>
+</td>
+
+
+
+
+
+
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+
+
+<!-- NAVBAR POPUP MENUS -->
+	
+
+
+
+
+
+	
+
+	
+
+	
+
+<!-- / NAVBAR POPUP MENUS -->
+
+<!-- PAGENAV POPUP -->
+
+	<div class="vbmenu_popup" id="pagenav_menu" style="display:none">
+		<table cellpadding="4" cellspacing="1" style="border: 0;">
+		<tr>
+			<td class="thead" nowrap="nowrap">Go to Page...</td>
+		</tr>
+		<tr>
+			<td class="vbmenu_option" title="nohilite">
+			<form action="https://www.unknowncheats.me/forum/index.php" method="get" onsubmit="return this.gotopage()" id="pagenav_form">
+				<input type="text" class="bginput" id="pagenav_itxt" style="font-size:11px" size="4" />
+				<input type="button" class="button" id="pagenav_ibtn" value="Go" />
+			</form>
+			</td>
+		</tr>
+		</table>
+	</div>
+
+<!-- / PAGENAV POPUP -->
+
+
+<!-- begin main inner table area-->
+
+<table style="width: 100%; background-color: #F7F7F7; padding: 10px;">
+<tr>
+<td>
+
+<!-- content table -->
+
+<table cellpadding="0" cellspacing="0" style="width: 100%; background-color: #ededed;">
+<tr>
+<td>
+
+<!-- open content container -->
+
+<div style="text-align: center;">
+	<div class="page" style="width:100%; text-align:left">
+            <div style="padding: 0px 25px 0px 25px; text-align: left;">
+
+
+
+<!-- nav buttons bar -->
+
+
+
+
+
+
+
+<!-- / nav buttons bar -->
+
+
+
+<script> 
+
+<!-- 
+function log_out(){ht=document.getElementsByTagName("html");ht[0].style.filter="progid:DXImageTransform.Microsoft.BasicImage(grayscale=1)";if(confirm('Are you sure you want to log out?')){return true}else{ht[0].style.filter="";return false}}
+//--> 
+</script>
+
+<br> 
+
+<!-- breadcrumb, login, pm info --> 
+<table id="breadcrumb" class="tborder" cellpadding="6" cellspacing="1" style="width: 100%; margin: 0 auto; border: none;"><tr><td class="alt1" style="width: 75%;">
+
+
+<table cellpadding="0" cellspacing="0" id="Table2" style="border: none;">
+<tr style="vertical-align: bottom;">
+<td><a rel="nofollow" href="https://www.unknowncheats.me/forum/anti-cheat-research/#" onclick="history.back(1); return false;"><img src="https://www.unknowncheats.me/forum/ambience/misc/navbits_start.gif" alt="Go Back" style="border: 0;"></a></td> 
+<td>&nbsp;</td> 
+<td style="width: 100%;">
+<span class="navbar"><a href="//www.unknowncheats.me/forum/index.php" accesskey="1">UnKnoWnCheaTs - Multiplayer Game Hacking and Cheats</a></span> 
+<nav itemscope itemtype="https://schema.org/BreadcrumbList">
+<ul style="list-style: none; margin: 0; padding: 0;">
+	<li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+	<span class="navbar"><a itemprop="url" href="https://www.unknowncheats.me/forum/anti-cheat-software-and-programming/?s=9de163253dbed483e1c48b9f8c329381"><span itemprop="name">Anti-Cheat Software &amp; Programming</span></a></span>
+	<meta itemprop="position" content="Anti-Cheat Software &amp; Programming">
+	<meta itemprop="item" content="https://www.unknowncheats.me/forum/forumdisplay.php?s=9de163253dbed483e1c48b9f8c329381&amp;f=3">
+	</li>
+</ul>
+</nav>
+</td> </tr> 
+<tr> 
+<td class="navbar" style="font-size:10pt; padding-top:1px" colspan="3">
+
+<a href="https://www.unknowncheats.me/forum/anti-cheat-research/"><img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/navbits_finallink.gif" alt="Reload this Page" style="border: 0;"></a>
+ 
+
+        <strong>Anti-Cheat Research</strong>
+
+</td></tr></table>			 
+ 
+<hr>
+<!-- banner ads -->
+
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; max-width: 100%;">
+  <a rel="sponsored noopener" href="https://www.unknowncheats.me/forum/misc.php?do=tad&amp;rad=ab_sw_banner" target="_blank" style="width: 301px; height: 60px; display: block;">
+    <video autoplay loop muted playsinline width="301" height="60" style="width: 100%; height: 100%; border:1px solid; display: block;">
+      <source src="https://www.unknowncheats.me/forum/images/ez/ab.webm" type="video/webm">
+      <img src="https://www.unknowncheats.me/forum/images/ez/ab.png" alt="Advertisement" width="301" height="60" style="width: 100%; height: 100%; display: block;">
+    </video>
+  </a>
+  <a rel="sponsored noopener" href="https://www.unknowncheats.me/forum/misc.php?do=tad&amp;rad=cv_sw_banner" target="_blank" style="width: 301px; height: 60px; display: block;">
+    <video autoplay loop muted playsinline width="301" height="60" style="width: 100%; height: 100%; border:1px solid; display: block;">
+      <source src="https://www.unknowncheats.me/forum/images/ez/cv.webm" type="video/webm">
+      <img src="https://www.unknowncheats.me/forum/images/ez/cv.png" alt="Advertisement" width="301" height="60" style="width: 100%; height: 100%; display: block;">
+    </video>
+  </a>
+</div>
+
+    <div style="text-align: center; font-size: 9px; font-family: Arial; padding-top: 2px;">
+advertisements</div>
+<!-- banner ads -->
+</td>	 
+
+
+
+<td class="alt2" style="padding: 0; white-space: nowrap;">
+<!-- login form --> 
+<form action="https://www.unknowncheats.me/forum/login.php" method="post" onsubmit="md5hash(vb_login_password, vb_login_md5password, vb_login_md5password_utf, 1)" id="Form2"> 
+<script src="clientscript/vbulletin_md5.js"></script> 
+
+<table cellpadding="0" cellspacing="3" id="Table4" style="border: none; margin: 0 auto;">
+<tr><td>
+<label for="navbar_username">User Name:</label><br>
+<input type="text" class="bginput" style="font-size: 11px" name="vb_login_username" id="navbar_username" size="12" accesskey="u">
+</td>
+<td>
+<label for="Password1">Password:</label><br>
+<input type="password" class="bginput" style="font-size: 11px" name="vb_login_password" size="12" accesskey="p" id="Password1">
+</td>
+</tr>
+<tr>
+<td style="text-align: left;">
+<label for="cb_cookieuser_navbar">
+<input type="checkbox" name="cookieuser" value="1" id="cb_cookieuser_navbar" accesskey="c"><span style="color: black;">Remember Me?</span>
+</label>
+</td>
+<td class="smallfont" style="text-align: center;">
+<input type="submit" class="button" value="Log in" title="Enter your username and password in the boxes provided to login, or click the 'register' button to create a profile for yourself." accesskey="s" id="Submit2" name="Submit2" style="width: 80px;">
+</td>
+</tr></table>
+
+<input type="hidden" name="s" value="9de163253dbed483e1c48b9f8c329381" id="Hidden8">
+<input type="hidden" name="securitytoken" value="guest"> 
+<input type="hidden" name="do" value="login" id="Hidden9">		 
+<input type="hidden" name="vb_login_md5password" id="Hidden10"> 
+<input type="hidden" name="vb_login_md5password_utf" id="Hidden11">
+<input type="hidden" name="url" value="/forum/index.php">
+</form> 
+
+<!-- / login form --> 
+</td></tr></table> 
+<!-- / breadcrumb, login, pm info --> 
+<!-- guest welcome message -->
+
+<!-- / guest welcome message -->
+
+
+
+
+    <br>
+
+
+
+
+
+<!-- threads list  -->
+
+<form action="https://www.unknowncheats.me/forum/inlinemod.php?forumid=185" method="post" id="inlinemodform">
+<input type="hidden" name="url" value="" />
+<input type="hidden" name="s" value="9de163253dbed483e1c48b9f8c329381" />
+<input type="hidden" name="securitytoken" value="guest" />
+<input type="hidden" name="forumid" value="185" />
+
+<!-- controls above thread list -->
+<table cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-bottom:3px">
+<tr valign="bottom">
+	<td class="smallfont"><a rel="nofollow" href="https://www.unknowncheats.me/forum/newthread.php?do=newthread&amp;f=185&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow"><img src="https://www.unknowncheats.me/forum/ambience/buttons/newthread.gif" alt="Post New Thread" title="Post New Thread" border="0" /></a></td>
+	<td align="right"><div class="pagenav" align="right">
+<table class="tborder" cellpadding="3" cellspacing="1" style="border: 0;">
+<tr>
+	<td class="vbmenu_control" style="font-weight:normal">Page 1 of 324</td>
+	
+	
+		<td class="alt2"><span class="smallfont" title="Showing results 1 to 30 of 9,695"><strong>1</strong></span></td>
+ <td class="alt1"><a rel="dofollow" class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index2.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 31 to 60 of 9,695">2</a></td><td class="alt1"><a rel="dofollow" class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index3.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 61 to 90 of 9,695">3</a></td><td class="alt1"><a rel="dofollow" class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index4.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 91 to 120 of 9,695">4</a></td><td class="alt1"><a rel="dofollow" class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index5.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 121 to 150 of 9,695">5</a></td><td class="alt1"><a class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index11.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 301 to 330 of 9,695"><!--+10-->11</a></td><td class="alt1"><a class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index51.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 1,501 to 1,530 of 9,695"><!--+50-->51</a></td><td class="alt1"><a class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index101.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 3,001 to 3,030 of 9,695"><!--+100-->101</a></td>
+	<td class="alt1"><a rel="next" class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index2.html?s=9de163253dbed483e1c48b9f8c329381" title="Next Page - Results 31 to 60 of 9,695">&gt;</a></td>
+	<td class="alt1" style="white-space: nowrap;"><a class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index324.html?s=9de163253dbed483e1c48b9f8c329381" title="Last Page - Results 9,691 to 9,695 of 9,695">Last <strong>&raquo;</strong></a></td>
+	<td class="vbmenu_control" title="forumdisplay.php?s=9de163253dbed483e1c48b9f8c329381&amp;f=185&amp;order=desc"><a name="PageNav"></a></td>
+</tr>
+</table>
+</div></td>
+</tr>
+</table>
+<!-- / controls above thread list -->
+<table class="tborder" cellpadding="6" cellspacing="1" border="0" width="100%" align="center" style="border-bottom-width:0px">
+<tr>
+	<td class="tcat" width="100%">Threads in Forum<span class="normal"> : Anti-Cheat Research</span></td>
+	<td class="vbmenu_control" id="forumtools" nowrap="nowrap"><a rel="nofollow" href="https://www.unknowncheats.me/forum/anti-cheat-research/?nojs=1#goto_forumtools" rel="nofollow">Forum Tools</a> <script type="text/javascript"> vbmenu_register("forumtools"); </script></td>
+	
+</tr>
+</table>
+
+<table class="tborder" cellpadding="6" cellspacing="1" border="0" width="100%" align="center" id="threadslist">
+<tbody>
+<tr>
+	
+<td class="alt1"><img src="https://www.unknowncheats.me/forum/ambience/statusicon/announcement_new.gif" border="0" alt="Announcement" />
+</td>
+
+<td class="alt2" colspan="5">
+		
+<div>
+		
+<span class="smallfont" style="float:right">Views: <strong>155</strong> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/announcements.html?s=9de163253dbed483e1c48b9f8c329381"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="View Announcement" border="0" /></a></span>
+			
+<font color=red><strong>Announcement</strong>:</font> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/announcements.html?s=9de163253dbed483e1c48b9f8c329381"><strong>Winter, Christmas & New Year's Banner Contest 2026</strong></a>
+		
+</div>
+		
+<div>			
+<span style="float:right">
+
+
+	
+</span>
+
+</div>
+	
+</td>
+</tr><tr>
+	
+<td class="alt1"><img src="https://www.unknowncheats.me/forum/ambience/statusicon/announcement_old.gif" border="0" alt="Announcement" />
+</td>
+
+<td class="alt2" colspan="5">
+		
+<div>
+		
+<span class="smallfont" style="float:right">Views: <strong>248,676</strong> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/announcements.html?s=9de163253dbed483e1c48b9f8c329381"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="View Announcement" border="0" /></a></span>
+			
+<font color=red><strong>Announcement</strong>:</font> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/announcements.html?s=9de163253dbed483e1c48b9f8c329381"><strong>Join Us as a Moderator: Shape the Future of Our Community</strong></a>
+		
+</div>
+		
+<div>			
+<span style="float:right">
+
+
+	
+</span>
+
+</div>
+	
+</td>
+</tr><tr>
+	
+<td class="alt1"><img src="https://www.unknowncheats.me/forum/ambience/statusicon/announcement_old.gif" border="0" alt="Announcement" />
+</td>
+
+<td class="alt2" colspan="5">
+		
+<div>
+		
+<span class="smallfont" style="float:right">Views: <strong>241,447</strong> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/announcements.html?s=9de163253dbed483e1c48b9f8c329381"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="View Announcement" border="0" /></a></span>
+			
+<font color=red><strong>Announcement</strong>:</font> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/announcements.html?s=9de163253dbed483e1c48b9f8c329381"><strong>Support the community by contributing to the Tutorials Wiki for this section!</strong></a>
+		
+</div>
+		
+<div>			
+<span style="float:right">
+
+
+	
+</span>
+
+</div>
+	
+</td>
+</tr><tr>
+	
+<td class="alt1"><img src="https://www.unknowncheats.me/forum/ambience/statusicon/announcement_old.gif" border="0" alt="Announcement" />
+</td>
+
+<td class="alt2" colspan="5">
+		
+<div>
+		
+<span class="smallfont" style="float:right">Views: <strong>44,040</strong> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/announcements.html?s=9de163253dbed483e1c48b9f8c329381"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="View Announcement" border="0" /></a></span>
+			
+<font color=red><strong>Announcement</strong>:</font> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/announcements.html?s=9de163253dbed483e1c48b9f8c329381"><strong>Moderators Needed to Expand and Revamp the Single Player Cheats Section</strong></a>
+		
+</div>
+		
+<div>			
+<span style="float:right">
+
+
+	
+</span>
+
+</div>
+	
+</td>
+</tr>
+<tr>
+
+	
+		<td class="thead" colspan="2">&nbsp;</td>
+	
+	<td class="thead" width="100%">
+		<span style="float:right"><a href="https://www.unknowncheats.me/forum/anti-cheat-research/?sort=voteavg&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Rating</a> </span>
+		<a href="https://www.unknowncheats.me/forum/anti-cheat-research/?order=asc&amp;sort=title&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Thread</a>  /
+		<a href="https://www.unknowncheats.me/forum/anti-cheat-research/?order=asc&amp;sort=postusername&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Thread Starter</a> 
+	</td>
+	<td class="thead" width="150" align="center" nowrap="nowrap"><span style="white-space:nowrap"><a href="https://www.unknowncheats.me/forum/anti-cheat-research/?s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Last Post</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/?order=asc&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow"><img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/buttons/sortasc.gif" alt="Reverse Sort Order" border="0" /></a></span></td>
+	<td class="thead" align="center" nowrap="nowrap"><span style="white-space:nowrap"><a href="https://www.unknowncheats.me/forum/anti-cheat-research/?sort=replycount&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Replies</a> </span></td>
+	<td class="thead" align="center" nowrap="nowrap"><span style="white-space:nowrap"><a href="https://www.unknowncheats.me/forum/anti-cheat-research/?sort=views&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Views</a> </span></td>
+
+	
+
+</tr>
+</tbody>
+
+
+
+	<!-- show threads -->
+	<tbody id="threadbits_forum_185">
+	
+	<tr>
+	<td class="alt1" id="td_threadstatusicon_333662">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_333662" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_333662" title="changelog: 
+ 
+6/11/2019: added video guids(registry keys). 
+6/10/2019: added another gotcha for disk serials. Also added another registry key that can be used to track you. 
+5/25/2019: added another...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="serials, spoof, mac, registry, device, serial, address, ioctl, return, cached" /> 
+					
+					
+					
+					 <a href="https://www.unknowncheats.me/forum/anti-cheat-research/#" onclick="attachments(333662); return false"> <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/paperclip.gif" border="0" alt="1 Attachment(s)" /></a> 
+					
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/sticky.gif" alt="Sticky Thread" /> 
+				</span>
+			
+			
+
+			
+			<font color="red"><b>Sticky</b></font>:
+			
+                        [Information]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/333662-methods-retrieving-unique-identifiers-hwids-pc.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_333662">All methods of retrieving unique identifiers(HWIDs) on your PC</a>
+
+			<span class="smallfont" style="white-space:nowrap">(<img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/multipage.gif" alt="Multi-page thread" border="0" />  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/333662-methods-retrieving-unique-identifiers-hwids-pc.html?s=9de163253dbed483e1c48b9f8c329381">1</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/333662-methods-retrieving-unique-identifiers-hwids-pc-2.html?s=9de163253dbed483e1c48b9f8c329381">2</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/333662-methods-retrieving-unique-identifiers-hwids-pc-3.html?s=9de163253dbed483e1c48b9f8c329381">3</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/333662-methods-retrieving-unique-identifiers-hwids-pc-4.html?s=9de163253dbed483e1c48b9f8c329381">4</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/333662-methods-retrieving-unique-identifiers-hwids-pc-5.html?s=9de163253dbed483e1c48b9f8c329381">5</a> ... <a href="https://www.unknowncheats.me/forum/anti-cheat-research/333662-methods-retrieving-unique-identifiers-hwids-pc-18.html?s=9de163253dbed483e1c48b9f8c329381">Last Page</a>)</span> 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/2681398.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">apexlegends</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 343, Views: 449,060">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			31st October 2026 <span class="time">11:12 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=333662&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">rastiemen</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/333662-methods-retrieving-unique-identifiers-hwids-pc-post4847571.html?s=9de163253dbed483e1c48b9f8c329381#post4847571"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=333662" onclick="who(333662); return false;">343</a></td>
+		<td class="alt2" align="center">449,060</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_75304">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_75304" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_75304" title="The aim of this topic is to create a complete index of all known (and less known) anti-cheats and the games they are used for. 
+Input is appreciated :) 
+ 
+ 
+ 
+ 
+ AnyBrain 
+ Advanced ProtectoR...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="anticheat, index" /> 
+					
+					
+					
+					
+					
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/sticky.gif" alt="Sticky Thread" /> 
+				</span>
+			
+			
+
+			
+			<font color="red"><b>Sticky</b></font>:
+			
+                        [Information]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/75304-anti-cheat-index.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_75304">Anti-cheat index</a>
+
+			<span class="smallfont" style="white-space:nowrap">(<img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/multipage.gif" alt="Multi-page thread" border="0" />  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/75304-anti-cheat-index.html?s=9de163253dbed483e1c48b9f8c329381">1</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/75304-anti-cheat-index-2.html?s=9de163253dbed483e1c48b9f8c329381">2</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/75304-anti-cheat-index-3.html?s=9de163253dbed483e1c48b9f8c329381">3</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/75304-anti-cheat-index-4.html?s=9de163253dbed483e1c48b9f8c329381">4</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/75304-anti-cheat-index-5.html?s=9de163253dbed483e1c48b9f8c329381">5</a> ... <a href="https://www.unknowncheats.me/forum/anti-cheat-research/75304-anti-cheat-index-10.html?s=9de163253dbed483e1c48b9f8c329381">Last Page</a>)</span> 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/905064.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">Sticky</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 197, Views: 308,403">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			15th March 2025 <span class="time">11:44 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=75304&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Tim76575</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/75304-anti-cheat-index-post4346082.html?s=9de163253dbed483e1c48b9f8c329381#post4346082"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=75304" onclick="who(75304); return false;">197</a></td>
+		<td class="alt2" align="center">308,403</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_161321">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_161321" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_161321" title="List updated on 31st August 2023 
+ 
+Releases: 
+ 
+  Cr3 Bypass 
+27th August 2023 
+ 
+ Steam &amp; PWA DLL hijack 
+26th August 2023">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="anticheat, bypass, complete, list, releases, sources" /> 
+					
+					
+					
+					
+					
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/sticky.gif" alt="Sticky Thread" /> 
+				</span>
+			
+			
+
+			
+			<font color="red"><b>Sticky</b></font>:
+			
+                        [Information]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/161321-anti-cheat-research-complete-sources-releases-list.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_161321">Anti-Cheat Research | Complete Sources &amp; Releases List</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/905064.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">Sticky</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 0, Views: 204,957">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			5th November 2015 <span class="time">09:56 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=161321&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Sticky</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/161321-anti-cheat-research-complete-sources-releases-list-post1346071.html?s=9de163253dbed483e1c48b9f8c329381#post1346071"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=161321" onclick="who(161321); return false;">0</a></td>
+		<td class="alt2" align="center">204,957</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_728387">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot_lock.gif" id="thread_statusicon_728387" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_728387" title="This forum allows discussion of anti-cheat systems, reverse engineering, and security research. To protect the site, we do not allow posts that directly provide anti-cheat bypasses. 
+ 
+Allowed 
+ 
+You...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="anti-cheat, bypass, allowed, research, code, memory, examples, directly, include, utilities" /> 
+					
+					
+					
+					
+					
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/sticky.gif" alt="Sticky Thread" /> 
+				</span>
+			
+			
+
+			
+			<font color="red"><b>Sticky</b></font>:
+			
+                        [Information]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/728387-anti-cheat-research-rules.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_728387">Anti-Cheat Research Rules</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/905064.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">Sticky</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 0, Views: 424,214">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			23rd January 2007 <span class="time">12:38 AM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=728387&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Sticky</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/728387-anti-cheat-research-rules-post4535991.html?s=9de163253dbed483e1c48b9f8c329381#post4535991"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=728387" onclick="who(728387); return false;">0</a></td>
+		<td class="alt2" align="center">424,214</td>
+
+		
+	
+
+	
+</tr>
+	
+
+        <!-- affiliate ads -->
+        
+        <tr>
+           <td class="alt1"><img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot_lock.gif" alt="thread hot locked"></td>
+           <!-- <td class="alt1"><img src="https://www.unknowncheats.me/forum/images/icons/exclamation.gif" alt="exclamation icon"></td> -->
+           <td class="alt1"></td>
+           <td class="alt2" >
+               <span style="float:right">
+                   <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="advert, rent, thread">
+                   <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/sticky.gif" alt="Sticky Thread" title="Sticky Thread">
+               </span>
+               <span style="color: red; font-weight: bold; text-align: center; padding: 12px 0;">Advert: </span>
+               <a rel="sponsored" href="https://www.unknowncheats.me/forum/misc.php?do=tad&amp;rad=uc_185_thread"><span style="text-shadow: #38ff00 0px 0px 5px;font-weight: bold;">Unlock the Power of Advertising: Rent This Thread!</span></a>
+           </td>
+           <td class="alt1" align="center">
+               <div class="smallfont" style="text-align:right; white-space:nowrap">13th June 2024 <span class="time">13:37 PM</span><br>by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=643238" rel="nofollow">ADS</a> <a href=""><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" title="Go to last post"></a>
+               </div>
+           </td>
+           <td class="alt2" align="center">
+               <a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=643238" onclick="who(643238); return false;">0</a>
+           </td>
+           <td class="alt1" align="center">81275</td>
+
+           
+        </tr>
+        
+        <!-- affiliate ads -->
+
+        <tr>
+            <td class="thead" colspan="7">&nbsp;</td>
+        </tr>
+
+	<tr>
+	<td class="alt1" id="td_threadstatusicon_779700">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_779700" alt="" border="" />
+	</td>
+	
+		<td class="alt2"><img src="https://www.unknowncheats.me/forum/images/icons/smiley.gif" alt="Smile" border="0" /></td>
+	
+
+	<td class="alt1" id="td_threadtitle_779700" title="Hey dear UC Community! 
+ 
+Today, I'm going to show you how I finally managed to get unbanned in Fortnite by spoofing hardware serials. 
+ 
+Keep in mind that this  might not work for everyone,...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="scsi, serial, ata, sha1, vpd, serials, ssd, sha256, direct, handle" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Information]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/779700-easyanticheat-fortnite-changed-unbanned.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_779700">EasyAntiCheat[Fortnite] What I Changed to Get Unbanned</a>
+
+			 <img src="https://www.unknowncheats.me/forum/ambience/statusicon/ajax_thread.gif" alt="live topic" />
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/6809304.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">Ketaminess</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 6, Views: 1,185">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">04:28 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=779700&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">zzray</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/779700-easyanticheat-fortnite-changed-unbanned-post4851634.html?s=9de163253dbed483e1c48b9f8c329381#post4851634"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=779700" onclick="who(779700); return false;">6</a></td>
+		<td class="alt2" align="center">1,185</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_764984">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_764984" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_764984" title="Some functions did not compile due to missing cfg, but should be good enough for analysis. 
+ 
+Download:">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="analysis, cfg, [release]" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Release]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/764984-anticheatexpert-devirtualized.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_764984">AntiCheatExpert Devirtualized</a>
+
+			<span class="smallfont" style="white-space:nowrap">(<img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/multipage.gif" alt="Multi-page thread" border="0" />  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/764984-anticheatexpert-devirtualized.html?s=9de163253dbed483e1c48b9f8c329381">1</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/764984-anticheatexpert-devirtualized-2.html?s=9de163253dbed483e1c48b9f8c329381">2</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/764984-anticheatexpert-devirtualized-3.html?s=9de163253dbed483e1c48b9f8c329381">3</a>)</span> <img src="https://www.unknowncheats.me/forum/ambience/statusicon/ajax_thread.gif" alt="live topic" />
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/7454218.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">JangSungMin</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 56, Views: 17,603">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">04:26 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=764984&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">2858357545</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/764984-anticheatexpert-devirtualized-post4851631.html?s=9de163253dbed483e1c48b9f8c329381#post4851631"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=764984" onclick="who(764984); return false;">56</a></td>
+		<td class="alt2" align="center">17,603</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_779967">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread.gif" id="thread_statusicon_779967" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_779967" title="// local variable allocation has failed, the output may be wrong! 
+BOOL __stdcall DllEntryPoint(HINSTANCE hinstDLL, DWORD fdwReason, LPVOID lpReserved) 
+{ 
+  __int64 v3; // r8 
+  __int64 v4; // rax 
+...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="protection, system32, [question]" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Question]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/779967-system32-eac_usermode-dll.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_779967">System32 Eac_Usermode.dll</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/4143861.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">Cypher332</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 1, Views: 95">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">03:51 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=779967&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">temp346835</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/779967-system32-eac_usermode-dll-post4851606.html?s=9de163253dbed483e1c48b9f8c329381#post4851606"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=779967" onclick="who(779967); return false;">1</a></td>
+		<td class="alt2" align="center">95</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_779731">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread.gif" id="thread_statusicon_779731" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_779731" title="I'm currently developing a Manual Mapper project  
+do you typically use legitimate code-signing certificates, or other supported methods?  
+I'm also curious about how researchers identify and study...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="drivers, [question], identify, study, vulnerable, examined, strong, ioctl, validation, security" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Question]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/779731-loading-custom-kernel-drivers-development.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_779731">Loading Custom Kernel Drivers During Development</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/7015378.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">Oxygenisdeath</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 2, Views: 157">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">03:40 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=779731&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">temp346835</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/779731-loading-custom-kernel-drivers-development-post4851595.html?s=9de163253dbed483e1c48b9f8c329381#post4851595"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=779731" onclick="who(779731); return false;">2</a></td>
+		<td class="alt2" align="center">157</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_779349">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_779349" alt="" border="" />
+	</td>
+	
+		<td class="alt2"><img src="https://www.unknowncheats.me/forum/images/smilies/mad.gif" alt="Angry" border="0" /></td>
+	
+
+	<td class="alt1" id="td_threadtitle_779349" title="Has Brawlhalla changed its ban system recently? 
+ 
+Changing your MAC address used to be enough to get unbanned, but it doesn't seem to work anymore. 
+ 
+I tried completely uninstalling Brawlhalla with...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="brawlhalla, address, mac, recently, ban, game, vpn, access, [question], change" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Question]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/779349-brawlhalla-hwid-ban-changes.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_779349">Brawlhalla HWID Ban Changes</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/7332852.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">tixeder</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 9, Views: 516">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">03:18 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=779349&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">kwrtell</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/779349-brawlhalla-hwid-ban-changes-post4851578.html?s=9de163253dbed483e1c48b9f8c329381#post4851578"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=779349" onclick="who(779349); return false;">9</a></td>
+		<td class="alt2" align="center">516</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_772439">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_772439" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_772439" title="its becoming harder and harder to do input safely across games, and a lot of people have stopped doing memory aim on ue because most games cross reference mouse input and camera rotation now. So I'm...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="input, games, rotation, cross, mouse, directly, safely, camera, safe, reference" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Source]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/772439-mouse-keyboard-memory-input-unreal-engine.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_772439">Mouse/Keyboard Memory Input | Unreal Engine</a>
+
+			<span class="smallfont" style="white-space:nowrap">(<img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/multipage.gif" alt="Multi-page thread" border="0" />  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/772439-mouse-keyboard-memory-input-unreal-engine.html?s=9de163253dbed483e1c48b9f8c329381">1</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/772439-mouse-keyboard-memory-input-unreal-engine-2.html?s=9de163253dbed483e1c48b9f8c329381">2</a>)</span> 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/6911240.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">reveriee</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 23, Views: 4,303">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">02:47 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=772439&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">nopesfart420</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/772439-mouse-keyboard-memory-input-unreal-engine-post4851531.html?s=9de163253dbed483e1c48b9f8c329381#post4851531"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=772439" onclick="who(772439); return false;">23</a></td>
+		<td class="alt2" align="center">4,303</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_779962">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread.gif" id="thread_statusicon_779962" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_779962" title="Im playing through a service called shadowpc since my laptop is very  and im trying to play games like fortnite, valorant etc but i cant since the anti cheat detects that it is a vm and kicks me out,...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="anti, [question], detects, valorant, kicks, hide, fortnite, called, bypass, detection" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Question]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/779962-bypass-anti-cheats-vm-detection.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_779962">Is there a way to bypass anti-cheats vm detection?</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/6786447.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">radxxkbb</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 1, Views: 102">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">02:24 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=779962&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">temp346835</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/779962-bypass-anti-cheats-vm-detection-post4851519.html?s=9de163253dbed483e1c48b9f8c329381#post4851519"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=779962" onclick="who(779962); return false;">1</a></td>
+		<td class="alt2" align="center">102</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_775945">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_775945" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_775945" title="After getting ignored by NVIDIA for around two weeks and their support basically telling me to  off, I am just releasing it here now. 
+ 
+This abuses NVIDIA's shared overlay mappings to render our own...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="texture, overlay, nvidia, process, shared, nvidias, compositor, target, slot, key" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Source]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/775945-nvidia-overlay-shared-mapping-exploit.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_775945">NVIDIA overlay shared-mapping exploit</a>
+
+			<span class="smallfont" style="white-space:nowrap">(<img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/multipage.gif" alt="Multi-page thread" border="0" />  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/775945-nvidia-overlay-shared-mapping-exploit.html?s=9de163253dbed483e1c48b9f8c329381">1</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/775945-nvidia-overlay-shared-mapping-exploit-2.html?s=9de163253dbed483e1c48b9f8c329381">2</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/775945-nvidia-overlay-shared-mapping-exploit-3.html?s=9de163253dbed483e1c48b9f8c329381">3</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/775945-nvidia-overlay-shared-mapping-exploit-4.html?s=9de163253dbed483e1c48b9f8c329381">4</a>)</span> 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/2918010.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">rqhz</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 65, Views: 11,916">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">01:16 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=775945&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">rqhz</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/775945-nvidia-overlay-shared-mapping-exploit-post4851443.html?s=9de163253dbed483e1c48b9f8c329381#post4851443"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=775945" onclick="who(775945); return false;">65</a></td>
+		<td class="alt2" align="center">11,916</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_773123">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_773123" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_773123" title="Hey UC, 
+ 
+I wanted to pile more on top of domme007's &quot;Javelin Journey&quot; thread. It was great to see someone start documenting EA's Javelin Anti-Cheat (EAAC) on the forum, especially the preloader...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="kernel, blocks, time, griffin, compiler, pipeline, binaries, pretty, post, notes" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Information]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/773123-ea-javelin-analysis-devirtualization.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_773123">EA Javelin analysis and devirtualization</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/7533860.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">javelinist</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 8, Views: 5,778">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">12:42 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=773123&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">botxaviour</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/773123-ea-javelin-analysis-devirtualization-post4851433.html?s=9de163253dbed483e1c48b9f8c329381#post4851433"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=773123" onclick="who(773123); return false;">8</a></td>
+		<td class="alt2" align="center">5,778</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_779915">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_779915" alt="" border="" />
+	</td>
+	
+		<td class="alt2"><img src="https://www.unknowncheats.me/forum/images/icons/cool.gif" alt="Talking" border="0" /></td>
+	
+
+	<td class="alt1" id="td_threadtitle_779915" title="Hey everyone, back with another writeup that two and a half people will actually read. When the Steam client finally moved to x64, Valve practically buried their classic 32-bit VAC. Out of the old...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="module, modules, report, vac, 32-bit, inside, calls, file, handle, original" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Release]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/779915-autopsy-dead-anti-cheat-15-modules-rebuilt-bit-bit-20-a.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_779915">Autopsy of a dead anti-cheat: 15 modules rebuilt bit-for-bit in C++20</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/3060000.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">SapDragon</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 3, Views: 371">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">12:05 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=779915&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Slanta</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/779915-autopsy-dead-anti-cheat-15-modules-rebuilt-bit-bit-20-a-post4851411.html?s=9de163253dbed483e1c48b9f8c329381#post4851411"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=779915" onclick="who(779915); return false;">3</a></td>
+		<td class="alt2" align="center">371</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_768463">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_768463" alt="" border="" />
+	</td>
+	
+		<td class="alt2"><img src="https://www.unknowncheats.me/forum/images/smilies/smile.gif" alt="Cool" border="0" /></td>
+	
+
+	<td class="alt1" id="td_threadtitle_768463" title="hello iam trying to learn how to make cheats for games with a normal anticheat,  
+i just want to ask if they also flag if a signed driver calls for example: MmCopyVirtualMemory,...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="flag, signed, [question], calls, driver, parameters, game, anticheat, learn, anticheats" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Question]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/768463-anticheats-flag-signed-drivers.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_768463">do anticheats flag from signed drivers?</a>
+
+			<span class="smallfont" style="white-space:nowrap">(<img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/multipage.gif" alt="Multi-page thread" border="0" />  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/768463-anticheats-flag-signed-drivers.html?s=9de163253dbed483e1c48b9f8c329381">1</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/768463-anticheats-flag-signed-drivers-2.html?s=9de163253dbed483e1c48b9f8c329381">2</a>)</span> 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/5993462.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">deveclipse</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 26, Views: 2,302">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">09:57 AM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=768463&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Xsynaptic</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/768463-anticheats-flag-signed-drivers-post4851343.html?s=9de163253dbed483e1c48b9f8c329381#post4851343"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=768463" onclick="who(768463); return false;">26</a></td>
+		<td class="alt2" align="center">2,302</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_764269">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_764269" alt="" border="" />
+	</td>
+	
+		<td class="alt2"><img src="https://www.unknowncheats.me/forum/images/smilies/smile.gif" alt="Cool" border="0" /></td>
+	
+
+	<td class="alt1" id="td_threadtitle_764269" title="Hey! I was recently trying to make with myself and claude an overlay that takes screenshot -&gt; sends to llm api via openrouter -&gt; returns answer on overlay. and i was wondering if this implementation...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="screenshot, overlay, bluebook, security, hardened, capture, dumb, sats, [coding], bypass" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Coding]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/764269-sat-bluebook-bypass.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_764269">SAT Bluebook bypass</a>
+
+			<span class="smallfont" style="white-space:nowrap">(<img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/multipage.gif" alt="Multi-page thread" border="0" />  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/764269-sat-bluebook-bypass.html?s=9de163253dbed483e1c48b9f8c329381">1</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/764269-sat-bluebook-bypass-2.html?s=9de163253dbed483e1c48b9f8c329381">2</a>)</span> 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/7070854.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">emeraldore</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 27, Views: 5,575">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">07:38 AM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=764269&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Jkz53</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/764269-sat-bluebook-bypass-post4851294.html?s=9de163253dbed483e1c48b9f8c329381#post4851294"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=764269" onclick="who(764269); return false;">27</a></td>
+		<td class="alt2" align="center">5,575</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_768191">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_768191" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_768191" title="Quick question: Does the trick of getting your fTPM to generate new serials by downgrading and then upgrading bios on a gigabyte motherboard with Intel processor only work on older ddr4 boards or...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="gigabyte, boards, tpm, intel, ddr5, thinking, [question], reason, build, searching" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Question]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/768191-gigabyte-tpm-spoof.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_768191">Gigabyte TPM spoof</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/6499669.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">voltron1234</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 10, Views: 1,382">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Today <span class="time">06:48 AM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=768191&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">laithiraq</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/768191-gigabyte-tpm-spoof-post4851279.html?s=9de163253dbed483e1c48b9f8c329381#post4851279"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=768191" onclick="who(768191); return false;">10</a></td>
+		<td class="alt2" align="center">1,382</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_779223">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_779223" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_779223" title="Hey everyone, 
+ 
+I'm relatively new to this stuff, so apologies if some of my questions sound basic. I've been researching how LockDown Browser detects external displays and restricts screen capture,...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="browser, capture, hdmi, lockdown, screen, basic, video, macbook, exam, [question]" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Question]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/779223-help-understanding-hdmi-detection-screen-capture-lockdown-browser.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_779223">Need Help Understanding HDMI Detection and Screen Capture with LockDown Browser</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/5222780.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">yeeeeeeeeeeees1</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 1, Views: 216">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Yesterday <span class="time">11:35 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=779223&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">NextrixVFX</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/779223-help-understanding-hdmi-detection-screen-capture-lockdown-browser-post4851082.html?s=9de163253dbed483e1c48b9f8c329381#post4851082"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=779223" onclick="who(779223); return false;">1</a></td>
+		<td class="alt2" align="center">216</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_776042">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_776042" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_776042" title="I know many ac's like EAC basically fully detect manually mapped drivers, but does BE detect it on all its games? 
+ 
+For example, if I can use KDMapper to map a custom WDM driver (I am not sure why...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="memory, detect, thread, map, driver, walking, manually, mapped, drivers, processs" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Question]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/776042-manual-map-bypass.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_776042">Manual map bypass for BE</a>
+
+			<span class="smallfont" style="white-space:nowrap">(<img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/multipage.gif" alt="Multi-page thread" border="0" />  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/776042-manual-map-bypass.html?s=9de163253dbed483e1c48b9f8c329381">1</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/776042-manual-map-bypass-2.html?s=9de163253dbed483e1c48b9f8c329381">2</a>)</span> 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/5038371.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">ErrorReturned</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 37, Views: 4,221">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Yesterday <span class="time">11:08 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=776042&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">NextrixVFX</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/776042-manual-map-bypass-post4851062.html?s=9de163253dbed483e1c48b9f8c329381#post4851062"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=776042" onclick="who(776042); return false;">37</a></td>
+		<td class="alt2" align="center">4,221</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_779776">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_779776" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_779776" title="Hello everyone, 
+ 
+I am relatively new to building custom FPGA firmware for my **CaptainDMA 75t v3** board.  
+ 
+I pulled the source from ufrisk's official repository 
+ 
+And followed...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="error, device, code, guide, firmware, pulled, issue, ###, custom, flashing" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Help]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/779776-help-dma-firmware-build-flashing-error.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_779776">Help: Dma Firmware Build &amp; Flashing Error</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/7610612.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">itsoscar</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 3, Views: 254">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Yesterday <span class="time">09:10 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=779776&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">itsoscar</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/779776-help-dma-firmware-build-flashing-error-post4850980.html?s=9de163253dbed483e1c48b9f8c329381#post4850980"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=779776" onclick="who(779776); return false;">3</a></td>
+		<td class="alt2" align="center">254</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_779262">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_779262" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_779262" title="Hi, 
+ 
+Long post, but I'd rather over-supply than get &quot;works for me&quot;. I'm not asking 
+for driver names - I can find those. I'm asking whether this specific wall is 
+passable, or whether I'm wrong...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="driver, page, dse, flag, signed, vbs, write, read, path, reads" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Discuss]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/779262-writable-cipolicy-page-26200-vbs-dse-bypass-vbs-running.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_779262">Writable CiPolicy page on 26200 with VBS | DSE bypass with VBS running - possible?</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/447709.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">vasiman</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 13, Views: 1,337">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Yesterday <span class="time">05:40 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=779262&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">AADDPP</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/779262-writable-cipolicy-page-26200-vbs-dse-bypass-vbs-running-post4850828.html?s=9de163253dbed483e1c48b9f8c329381#post4850828"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=779262" onclick="who(779262); return false;">13</a></td>
+		<td class="alt2" align="center">1,337</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_754948">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_754948" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_754948" title="SmmMem 
+Driverless Windows memory access through SMM with a usermode API 
+ 
+PROD VERSION   |   DEBUG VERSION 
+ 
+https://i.imgur.com/6pFl24K.mp4 
+ 
+ 
+01  What is SmmMem?">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="smm, api, memory, windows, acpi, wmi, project, smmmem, kernel, driver" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Release]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_754948">SmmMem - Driverless Windows Memory Access Through SMM</a>
+
+			<span class="smallfont" style="white-space:nowrap">(<img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/multipage.gif" alt="Multi-page thread" border="0" />  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm.html?s=9de163253dbed483e1c48b9f8c329381">1</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm-2.html?s=9de163253dbed483e1c48b9f8c329381">2</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm-3.html?s=9de163253dbed483e1c48b9f8c329381">3</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm-4.html?s=9de163253dbed483e1c48b9f8c329381">4</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm-5.html?s=9de163253dbed483e1c48b9f8c329381">5</a> ... <a href="https://www.unknowncheats.me/forum/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm-7.html?s=9de163253dbed483e1c48b9f8c329381">Last Page</a>)</span> 
+		</div>
+
+		
+
+		<div class="smallfont">
+			<span style="float:right"><img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/rating/rating_5.gif" border="0" alt="Thread Rating: 3 votes, 5.00 average." /></span>
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/7370026.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">vtilo</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 128, Views: 38,666">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Yesterday <span class="time">05:40 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=754948&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">vtilo</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/754948-smmmem-driverless-windows-memory-access-smm-post4850827.html?s=9de163253dbed483e1c48b9f8c329381#post4850827"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=754948" onclick="who(754948); return false;">128</a></td>
+		<td class="alt2" align="center">38,666</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_778080">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_778080" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_778080" title="Tsk tsk Xyrem, what are those detecitons you're adding for my usermode stuff? 
+ 
+Thanks to a tool i've been developing with   Metick, we can fully devirt griffin now. 
+ 
+Tools used : Our own...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="stuff, hwnd, tool, usermode, agent, tsk, world, logging, literally, hooks" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Release]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/778080-vanguards-detection-devirtd.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_778080">Vanguard's new detection (Fully devirt'd)</a>
+
+			<span class="smallfont" style="white-space:nowrap">(<img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/multipage.gif" alt="Multi-page thread" border="0" />  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/778080-vanguards-detection-devirtd.html?s=9de163253dbed483e1c48b9f8c329381">1</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/778080-vanguards-detection-devirtd-2.html?s=9de163253dbed483e1c48b9f8c329381">2</a>)</span> 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/7116428.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">TheRealWaryas</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 27, Views: 12,331">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Yesterday <span class="time">05:06 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=778080&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">yusukedao</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/778080-vanguards-detection-devirtd-post4850804.html?s=9de163253dbed483e1c48b9f8c329381#post4850804"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=778080" onclick="who(778080); return false;">27</a></td>
+		<td class="alt2" align="center">12,331</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_779719">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_779719" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_779719" title="Good afternoon, everyone! I’m currently studying the topic of game cheats—yes, I’m still just starting out. 
+I’ve reached the section on kernel-mode drivers, and I have a few questions: 
+ 
+1. To load...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="driver, game, load, i’m, questions, create, inject, acquire, dump, dumper" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Help]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/779719-questions-kernel-drivers.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_779719">Questions about Kernel Drivers</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/1430764.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">mrmadaraplays</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 5, Views: 419">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Yesterday <span class="time">03:07 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=779719&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">temp346835</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/779719-questions-kernel-drivers-post4850708.html?s=9de163253dbed483e1c48b9f8c329381#post4850708"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=779719" onclick="who(779719); return false;">5</a></td>
+		<td class="alt2" align="center">419</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_774748">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_774748" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_774748" title="Hello, delivering to you guys opsec level hyperion emulator 
+Fun fact: some executor provider paid for about 100K+ for a similar concept. 
+ 
+The method used has fallen in the wrong hands some weeks...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="awaiting, disabler, hyperion, [release]" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Release]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/774748-hyperion-disabler.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_774748">Hyperion Disabler</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/3966553.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">vectless</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 14, Views: 5,048">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Yesterday <span class="time">01:40 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=774748&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">erdit</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/774748-hyperion-disabler-post4850632.html?s=9de163253dbed483e1c48b9f8c329381#post4850632"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=774748" onclick="who(774748); return false;">14</a></td>
+		<td class="alt2" align="center">5,048</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_779772">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_779772" alt="" border="" />
+	</td>
+	
+		<td class="alt2"><img src="https://www.unknowncheats.me/forum/images/smilies/help.gif" alt="Question" border="0" /></td>
+	
+
+	<td class="alt1" id="td_threadtitle_779772" title="I've been working on a few externals and internals over the past several months to a year, and I'm pretty confident I can make a working cheat at this point. 
+ 
+The main thing I'm struggling with is...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="reversing, games, guys, start, started, free, question, battleye, eac, [help]" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Help]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/779772-anticheat-help.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_779772">Anticheat help</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/4213539.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">Fernando2344</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 4, Views: 282">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			Yesterday <span class="time">12:07 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=779772&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">2744436649</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/779772-anticheat-help-post4850548.html?s=9de163253dbed483e1c48b9f8c329381#post4850548"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=779772" onclick="who(779772); return false;">4</a></td>
+		<td class="alt2" align="center">282</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_778867">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_778867" alt="" border="" />
+	</td>
+	
+		<td class="alt2"><img src="https://www.unknowncheats.me/forum/images/smilies/help.gif" alt="Question" border="0" /></td>
+	
+
+	<td class="alt1" id="td_threadtitle_778867" title="Hello, I have recently started reverse engineering an old MMORPG. I have reversed the packet encryption and decryption and I am able to log into the game, send packets, etc. Issue is nProtect...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="gameguard, server, client, data, research, reverse, heartbeat, payload, nprotect, sends" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Help]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/778867-nprotect-gameguard-heartbeat.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_778867">nProtect GameGuard heartbeat</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/6173016.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">zazazan1</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 2, Views: 321">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			3rd November 2026 <span class="time">04:54 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=778867&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">hikki11</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/778867-nprotect-gameguard-heartbeat-post4849872.html?s=9de163253dbed483e1c48b9f8c329381#post4849872"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=778867" onclick="who(778867); return false;">2</a></td>
+		<td class="alt2" align="center">321</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_778360">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_778360" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_778360" title="Does (Fortnite) EAC monitor the HAL private dispatch table for data pointer hook tampering? Seems like a pretty standard check before firing its NMIs because I know of an AC that performs such check...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="table, check, private, dispatch, hal, nmis, [discuss], system, checks, performs" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Discuss]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/778360-hal-private-dispatch-table.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_778360">HAL Private Dispatch Table</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/7031369.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">HasBee2003</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 12, Views: 1,571">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			3rd November 2026 <span class="time">01:30 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=778360&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">huaba1337</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/778360-hal-private-dispatch-table-post4849690.html?s=9de163253dbed483e1c48b9f8c329381#post4849690"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=778360" onclick="who(778360); return false;">12</a></td>
+		<td class="alt2" align="center">1,571</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_762004">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_762004" alt="" border="" />
+	</td>
+	
+		<td class="alt2"><img src="https://www.unknowncheats.me/forum/images/icons/xx.gif" alt="Post" border="0" /></td>
+	
+
+	<td class="alt1" id="td_threadtitle_762004" title="I spent some time looking into hypervisor timing checks and vm detection ( kvm ) and why normal concealment methods do not address all of them. CPUID results, MSRs, control-register behavior, and VMX...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="checks, counter, cpuid, logical, processor, exit, timing, vmx, operation, tsc" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Information]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/762004-detection-virtualization.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_762004">Detection in Virtualization</a>
+
+			<span class="smallfont" style="white-space:nowrap">(<img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/multipage.gif" alt="Multi-page thread" border="0" />  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/762004-detection-virtualization.html?s=9de163253dbed483e1c48b9f8c329381">1</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/762004-detection-virtualization-2.html?s=9de163253dbed483e1c48b9f8c329381">2</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/762004-detection-virtualization-3.html?s=9de163253dbed483e1c48b9f8c329381">3</a>)</span> 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/4080188.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">obby1234</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 40, Views: 9,421">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			3rd November 2026 <span class="time">12:09 AM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=762004&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">1koohs</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/762004-detection-virtualization-post4849302.html?s=9de163253dbed483e1c48b9f8c329381#post4849302"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=762004" onclick="who(762004); return false;">40</a></td>
+		<td class="alt2" align="center">9,421</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_748929">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_748929" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_748929" title="Hello everyone, I am currently conducting reverse engineering analysis on the latest anti-cheat update for SCP:SL and have hit a wall. I am looking for some advice on analysis strategies. 
+To deeply...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="anti-cheat, analysis, detection, logic, flow, signatures, hook, themida, protected, api" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Help]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/748929-scpsl.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_748929">SCPSL</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/6061472.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">to0c</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 1, Views: 1,047">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			2nd November 2026 <span class="time">05:09 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=748929&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Randopetboyz1</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/748929-scpsl-post4849022.html?s=9de163253dbed483e1c48b9f8c329381#post4849022"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=748929" onclick="who(748929); return false;">1</a></td>
+		<td class="alt2" align="center">1,047</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_768408">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_768408" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_768408" title="Note: Due to the volume of technical detail in this post, I used AI assistance 
+in writing and organizing the content. All code and findings are my own. 
+:hump:...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="hook, tagwnd, window, kernel, ept, exstyle, path, capture, detection, process" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Source]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/768408-hiding-overlay-hwnds-via-ept-hook-ntuserbuildhwndlist.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_768408">Hiding Overlay HWNDs via EPT Hook on NtUserBuildHwndList</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/1785897.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">spyhello</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 12, Views: 2,810">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			2nd November 2026 <span class="time">08:35 AM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=768408&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">texaftertex</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/768408-hiding-overlay-hwnds-via-ept-hook-ntuserbuildhwndlist-post4848769.html?s=9de163253dbed483e1c48b9f8c329381#post4848769"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=768408" onclick="who(768408); return false;">12</a></td>
+		<td class="alt2" align="center">2,810</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_778820">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_778820" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_778820" title="I am not sure if this is public knowledge but on most bios firmware you can set tpm to compatibility mode (TCG_1_2) and it will leave the tpm accessible but not touched by firmware.  
+ 
+you will need...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="tpm, boot, firmware, pcrs, sha-256, found, hypervisor, pass, reset, efi" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Information]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/778820-bypassing-tpm-secureboot-efi-hypervisor.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_778820">Bypassing TPM/Secureboot with an EFI hypervisor</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/1518297.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">hitome55</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 14, Views: 4,128">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			2nd November 2026 <span class="time">01:01 AM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=778820&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">erossdss</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/778820-bypassing-tpm-secureboot-efi-hypervisor-post4848592.html?s=9de163253dbed483e1c48b9f8c329381#post4848592"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=778820" onclick="who(778820); return false;">14</a></td>
+		<td class="alt2" align="center">4,128</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_766878">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_766878" alt="" border="" />
+	</td>
+	
+		<td class="alt2"><img src="https://www.unknowncheats.me/forum/images/icons/xx.gif" alt="Post" border="0" /></td>
+	
+
+	<td class="alt1" id="td_threadtitle_766878" title="Hi guys, there is not much to say. here is a mouse driver. 
+ 
+Tested on games: 
+Valorant, Strinova, FragPunk, Overwatch. 
+ 
+You can use sc start and use the driver :) 
+ 
+Example is included so you...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="driver, mouse, [release], overwatch, start, included, strinova, paste, wait, fragpunk" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Release]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/766878-mouse-driver-example-signed-microsoft.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_766878">Mouse Driver + Example | Signed By Microsoft (WORKING)</a>
+
+			<span class="smallfont" style="white-space:nowrap">(<img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/multipage.gif" alt="Multi-page thread" border="0" />  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/766878-mouse-driver-example-signed-microsoft.html?s=9de163253dbed483e1c48b9f8c329381">1</a> <a href="https://www.unknowncheats.me/forum/anti-cheat-research/766878-mouse-driver-example-signed-microsoft-2.html?s=9de163253dbed483e1c48b9f8c329381">2</a>)</span> 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/2144814.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">Reezli</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 32, Views: 7,742">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			2nd November 2026 <span class="time">12:02 AM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=766878&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">prodyhis</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/766878-mouse-driver-example-signed-microsoft-post4848569.html?s=9de163253dbed483e1c48b9f8c329381#post4848569"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=766878" onclick="who(766878); return false;">32</a></td>
+		<td class="alt2" align="center">7,742</td>
+
+		
+	
+
+	
+</tr><tr>
+	<td class="alt1" id="td_threadstatusicon_779526">
+		
+		<img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" id="thread_statusicon_779526" alt="" border="" />
+	</td>
+	
+		<td class="alt2">&nbsp;</td>
+	
+
+	<td class="alt1" id="td_threadtitle_779526" title="We’re analyzing recorded traffic offline. We can derive the key from the PacketKey token; the Park–Miller KDF and ChaCha20 implementation match a known reference session. 
+ 
+The missing input is: 
+...">
+
+	    
+		<div>
+			
+				<span style="float:right">
+					 <img class="inlineimg" src="https://www.unknowncheats.me/forum/ambience/misc/tag.png" alt="ue4.18.1, kdf, reference, we’re, parser, packets, fails, [help], ue4, attempted" /> 
+					
+					
+					
+					
+					
+					
+				</span>
+			
+			
+
+			
+			
+			
+                        [Help]
+
+			<a href="https://www.unknowncheats.me/forum/anti-cheat-research/779526-title-ue4-18-1-kdf-solved-stuck-gameid-nonce-recovery.html?s=9de163253dbed483e1c48b9f8c329381" id="thread_title_779526">Title: UE4.18.1 — KDF solved, stuck on GameID/nonce recovery</a>
+
+			 
+		</div>
+
+		
+
+		<div class="smallfont">
+			
+			
+				<span style="cursor:pointer" onclick="window.open('https://www.unknowncheats.me/forum/members/2754905.html?s=9de163253dbed483e1c48b9f8c329381', '_self')">mijovi</span>
+			
+		</div>
+
+		
+
+	</td>
+
+	
+	<td class="alt2" title="Replies: 1, Views: 271">
+		<div class="smallfont" style="text-align:right; white-space:nowrap">
+			1st November 2026 <span class="time">11:28 PM</span><br />
+			by <a href="https://www.unknowncheats.me/forum/member.php?find=lastposter&amp;t=779526&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Heashey</a>  <a href="https://www.unknowncheats.me/forum/anti-cheat-research/779526-title-ue4-18-1-kdf-solved-stuck-gameid-nonce-recovery-post4848545.html?s=9de163253dbed483e1c48b9f8c329381#post4848545"><img class="inlineimg" width="6" height="9" src="https://www.unknowncheats.me/forum/ambience/buttons/lastpost.gif" alt="Go to last post" border="0" /></a>
+		</div>
+	</td>
+	
+
+	
+		<td class="alt1" align="center"><a rel="nofollow" href="https://www.unknowncheats.me/forum/misc.php?do=whoposted&amp;t=779526" onclick="who(779526); return false;">1</a></td>
+		<td class="alt2" align="center">271</td>
+
+		
+	
+
+	
+</tr>
+	</tbody>
+	<!-- end show threads -->
+
+</table>
+
+<!-- controls below thread list --><div style="height: 0px !important; overflow: hidden !important;">90353748e6549cd1148d01dde3b3bc75</div>
+
+<table cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-top:3px">
+<tr valign="top">
+	<td class="smallfont"><a href="https://www.unknowncheats.me/forum/newthread.php?do=newthread&amp;f=185&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow"><img src="https://www.unknowncheats.me/forum/ambience/buttons/newthread.gif" alt="Post New Thread" title="Post New Thread" border="0" /></a></td>
+
+	
+		<td align="right"><div class="pagenav" align="right">
+<table class="tborder" cellpadding="3" cellspacing="1" style="border: 0;">
+<tr>
+	<td class="vbmenu_control" style="font-weight:normal">Page 1 of 324</td>
+	
+	
+		<td class="alt2"><span class="smallfont" title="Showing results 1 to 30 of 9,695"><strong>1</strong></span></td>
+ <td class="alt1"><a rel="dofollow" class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index2.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 31 to 60 of 9,695">2</a></td><td class="alt1"><a rel="dofollow" class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index3.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 61 to 90 of 9,695">3</a></td><td class="alt1"><a rel="dofollow" class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index4.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 91 to 120 of 9,695">4</a></td><td class="alt1"><a rel="dofollow" class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index5.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 121 to 150 of 9,695">5</a></td><td class="alt1"><a class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index11.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 301 to 330 of 9,695"><!--+10-->11</a></td><td class="alt1"><a class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index51.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 1,501 to 1,530 of 9,695"><!--+50-->51</a></td><td class="alt1"><a class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index101.html?s=9de163253dbed483e1c48b9f8c329381" title="Show results 3,001 to 3,030 of 9,695"><!--+100-->101</a></td>
+	<td class="alt1"><a rel="next" class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index2.html?s=9de163253dbed483e1c48b9f8c329381" title="Next Page - Results 31 to 60 of 9,695">&gt;</a></td>
+	<td class="alt1" style="white-space: nowrap;"><a class="smallfont" href="https://www.unknowncheats.me/forum/anti-cheat-research/index324.html?s=9de163253dbed483e1c48b9f8c329381" title="Last Page - Results 9,691 to 9,695 of 9,695">Last <strong>&raquo;</strong></a></td>
+	<td class="vbmenu_control" title="forumdisplay.php?s=9de163253dbed483e1c48b9f8c329381&amp;f=185&amp;order=desc"><a name="PageNav"></a></td>
+</tr>
+</table>
+</div>
+		
+		</td>
+	
+</tr>
+</table>
+<!-- / controls below thread list -->
+</form>
+
+<br>
+
+
+
+<!-- Active Users in this Forum (and sub-forums) and Moderators -->
+
+<form action="https://www.unknowncheats.me/forum/forumdisplay.php" method="get">
+<input type="hidden" name="s" value="9de163253dbed483e1c48b9f8c329381" />
+<input type="hidden" name="f" value="185" />
+<input type="hidden" name="page" value="1" />
+<input type="hidden" name="pp" value="30" />
+
+<table class="tborder" cellpadding="6" cellspacing="1" border="0" width="100%" align="center">
+<tr>
+	<td class="tcat">Display Options</td>
+	
+	
+	<td class="tcat">Moderators</td>
+	
+</tr>
+<tr>
+	<td class="thead">Showing threads 1 to 30 of 9695</td>
+	
+	
+	<td class="thead">Moderators : 2</td>
+	
+</tr>
+<tr valign="top">
+	<td class="alt1">
+
+		<table cellpadding="0" cellspacing="1" border="0">
+		<tr valign="bottom">
+			<td class="smallfont" style="padding-right:6px">
+				<div><label for="sel_sort">Sorted By</label></div>
+				<select name="sort" id="sel_sort">
+					<option value="title" >Thread Title</option>
+					<option value="lastpost" selected="selected">Last Post Time</option>
+					<option value="dateline" >Thread Start Time</option>
+					<option value="replycount" >Number of Replies</option>
+					<option value="views" >Number of Views</option>
+					<option value="postusername" >Thread Starter</option>
+					<option value="voteavg" >Thread Rating</option>
+				</select>
+			</td>
+			<td class="smallfont" style="padding-right:6px">
+				<div><label for="sel_order">Sort Order</label></div>
+				<select name="order" id="sel_order">
+					<option value="asc" >Ascending</option>
+					<option value="desc" selected="selected">Descending</option>
+				</select>
+			</td>
+			<td class="smallfont">
+				<div><label for="sel_daysprune">From The</label></div>
+				<select name="daysprune" id="sel_daysprune">
+					<option value="1" >Last Day</option>
+					<option value="2" >Last 2 Days</option>
+					<option value="7" >Last Week</option>
+					<option value="10" >Last 10 Days</option>
+					<option value="14" >Last 2 Weeks</option>
+					<option value="30" >Last Month</option>
+					<option value="45" >Last 45 Days</option>
+					<option value="60" >Last 2 Months</option>
+					<option value="75" >Last 75 Days</option>
+					<option value="100" >Last 100 Days</option>
+					<option value="365" >Last Year</option>
+					<option value="-1" selected="selected">Beginning</option>
+				</select>
+			</td>
+		</tr>
+		<tr valign="bottom">
+			<td class="smallfont" colspan="2">
+			
+				<div><label for="sel_prefixid">Prefix</label></div>
+				<select name="prefixid" id="sel_prefixid">
+					<option value="" selected="selected">(any prefix)</option>
+					<option value="-1">(no prefix)</option>
+					<option value="Coding" class="" >[Coding]</option>
+<option value="Discuss" class="" >[Discuss]</option>
+<option value="Detected" class="" >[Detected]</option>
+<option value="Glitch" class="" >[Glitch]</option>
+<option value="Help" class="" >[Help]</option>
+<option value="Information" class="" >[Information]</option>
+<option value="News" class="" >[News]</option>
+<option value="Release" class="" >[Release]</option>
+<option value="Request" class="" >[Request]</option>
+<option value="Source" class="" >[Source]</option>
+<option value="Outdated" class="" >[Outdated]</option>
+<option value="Tutorial" class="" >[Tutorial]</option>
+<option value="Question" class="" >[Question]</option>
+
+				</select>
+			
+			</td>
+			<td class="smallfont" align="right" style="padding-top:6px">
+				<input type="submit" class="button" value="Show Threads" />
+			</td>
+		</tr>
+		</table>
+
+	</td>
+	
+	
+	<td class="alt1"><div class="smallfont"><a href="https://www.unknowncheats.me/forum/members/6565128.html?s=9de163253dbed483e1c48b9f8c329381"><span style="color: #000080; font-weight: bold;">Billbob897</span></a>, <a href="https://www.unknowncheats.me/forum/members/3344940.html?s=9de163253dbed483e1c48b9f8c329381"><span style="color: #628EFF; font-weight: bold;">malloc2k</span></a>&nbsp;</div></td>
+	
+</tr>
+</table>
+
+</form>
+<!-- End Active Users in this Forum (and sub-forums) and Moderators -->
+
+
+<br>
+<!-- popup menu contents -->
+
+
+<!-- forum tools menu -->
+<div class="vbmenu_popup" id="forumtools_menu" style="display:none">
+<form action="https://www.unknowncheats.me/forum/moderator.php?f=185" method="post" name="forumadminform">
+	<table cellpadding="4" cellspacing="1" border="0">
+	<tr><td class="thead">Forum Tools<a name="goto_forumtools"></a></td></tr>
+	<tr><td class="vbmenu_option"><a href="https://www.unknowncheats.me/forum/newthread.php?do=newthread&amp;f=185&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Post a New Thread</a></td></tr>
+	<tr><td class="vbmenu_option"><a href="https://www.unknowncheats.me/forum/forumdisplay.php?do=markread&amp;markreadhash=guest&amp;f=185&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow" onclick="return mark_forum_read(185);">Mark This Forum Read</a></td></tr>
+	<tr>
+		<td class="vbmenu_option">
+		
+			<a href="https://www.unknowncheats.me/forum/subscription.php?do=addsubscription&amp;f=185&amp;s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">Subscribe to This Forum</a>
+		
+		</td>
+	</tr>
+	<tr><td class="vbmenu_option"><a href="https://www.unknowncheats.me/forum/anti-cheat-software-and-programming/?s=9de163253dbed483e1c48b9f8c329381" rel="nofollow">View Parent Forum</a></td></tr>
+	
+	</table>
+</form>
+</div>
+<!-- / forum tools menu -->
+
+<!-- inline mod menu -->
+
+<!-- / inline mod menu -->
+
+<!-- / popup menu contents -->
+
+
+
+
+<!-- ############## END THREADS LIST ##############  -->
+
+
+<script type="text/javascript" src="clientscript/vbulletin_read_marker.js?v=387"></script>
+<script type="text/javascript">
+<!--
+vbphrase['doubleclick_forum_markread'] = "Double-click this icon to mark this forum and its contents as read";
+init_forum_readmarker_system();
+//-->
+</script>
+
+
+
+<!-- icon key -->
+
+<table cellpadding="2" cellspacing="0" border="0">
+<tr>
+	<td><img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_new.gif" alt="New posts" border="0" /></td>
+	<td class="smallfont">New posts</td>
+	
+		<td><img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot_new.gif" alt="More than 20 replies or 200 views" border="0" /></td>
+		<td class="smallfont">Hot thread with new posts</td>
+	
+</tr>
+<tr>
+	<td><img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread.gif" alt="No new posts" border="0" /></td>
+	<td class="smallfont">No new posts</td>
+	
+		<td><img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_hot.gif" alt="More than 20 replies or 200 views" border="0" /></td>
+		<td class="smallfont">Hot thread with no new posts</td>
+	
+</tr>
+<tr>
+	<td><img src="https://www.unknowncheats.me/forum/ambience/statusicon/thread_lock.gif" alt="Closed Thread" border="0" /></td>
+	<td class="smallfont">Thread is closed</td>
+	
+		<td colspan="2">&nbsp;</td>
+	
+</tr>
+</table>
+
+<!-- / icon key -->
+
+<!-- forum rules & forum jump -->
+<table cellpadding="0" cellspacing="0" border="0" width="100%" align="center">
+<tr valign="bottom">
+	<td width="100%">
+		<div class="smallfont">&nbsp;</div>
+		
+	</td>
+	<td>
+		<div class="smallfont" style="text-align:left; white-space:nowrap">
+	<form action="https://www.unknowncheats.me/forum/forumdisplay.php" method="get">
+	<input type="hidden" name="s" value="9de163253dbed483e1c48b9f8c329381" />
+	<input type="hidden" name="daysprune" value="-1" />
+	<strong>Forum Jump</strong><br />
+	<select name="f" onchange="this.form.submit();">
+		<optgroup label="Site Areas">
+			<option value="cp" >User Control Panel</option>
+			<option value="pm" >Private Messages</option>
+			<option value="subs" >Subscriptions</option>
+			<option value="wol" >Who's Online</option>
+			<option value="search" >Search Forums</option>
+			<option value="home" >Forums Home</option>
+		</optgroup>
+		
+		<optgroup label="Forums">
+		<option value="1" class="fjdpth0" > General UC</option>
+<option value="87" class="fjdpth1" >&nbsp; &nbsp;  Information and Announcements</option>
+<option value="584" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Member of the Month</option>
+<option value="191" class="fjdpth1" >&nbsp; &nbsp;  Forum General</option>
+<option value="765" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Introductions</option>
+<option value="192" class="fjdpth1" >&nbsp; &nbsp;  Off Topic</option>
+<option value="608" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Music and Videos</option>
+<option value="94" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Spam</option>
+<option value="476" class="fjdpth1" >&nbsp; &nbsp;  Forum Feedback</option>
+<option value="156" class="fjdpth0" > First-Person Shooters</option>
+<option value="769" class="fjdpth1" >&nbsp; &nbsp;  ARC Raiders</option>
+<option value="599" class="fjdpth1" >&nbsp; &nbsp;  ARMA Series</option>
+<option value="600" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  ARMA 2</option>
+<option value="602" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  ARMA 2 Scripting</option>
+<option value="621" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Source Code</option>
+<option value="622" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Tutorials</option>
+<option value="601" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  ARMA 3</option>
+<option value="623" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Source Code</option>
+<option value="624" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Tutorials</option>
+<option value="660" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  DayZ SA</option>
+<option value="699" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Source Code</option>
+<option value="700" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Tutorials</option>
+<option value="567" class="fjdpth1" >&nbsp; &nbsp;  All Points Bulletin</option>
+<option value="580" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  APB:RU (Innova)</option>
+<option value="615" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Source Code</option>
+<option value="616" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Tutorials</option>
+<option value="653" class="fjdpth1" >&nbsp; &nbsp;  Alliance of Valiant Arms</option>
+<option value="389" class="fjdpth1" >&nbsp; &nbsp;  America's Army Operations</option>
+<option value="544" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  America's Army Operations 2.x</option>
+<option value="546" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  2.x Coding and Tutorials</option>
+<option value="545" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  America's Army Operations 3.x</option>
+<option value="547" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  3.x Coding and Tutorials</option>
+<option value="620" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Tutorials</option>
+<option value="657" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  America's Army: Proving Grounds</option>
+<option value="726" class="fjdpth1" >&nbsp; &nbsp;  Apex Legends</option>
+<option value="367" class="fjdpth1" >&nbsp; &nbsp;  Battlefield Series</option>
+<option value="369" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield 1942</option>
+<option value="370" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield Vietnam</option>
+<option value="368" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield 2</option>
+<option value="445" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield 2142</option>
+<option value="539" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield Bad Company 2</option>
+<option value="514" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield Heroes</option>
+<option value="564" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield Play4Free</option>
+<option value="572" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield 3</option>
+<option value="644" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield 4</option>
+<option value="672" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield Hardline</option>
+<option value="694" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield 1</option>
+<option value="719" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield V</option>
+<option value="738" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield 2042</option>
+<option value="766" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Battlefield 6</option>
+<option value="40" class="fjdpth1" >&nbsp; &nbsp;  Call of Duty Series</option>
+<option value="71" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call Of Duty 1</option>
+<option value="208" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty 2</option>
+<option value="492" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty 4: Modern Warfare</option>
+<option value="503" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty 5: World at War</option>
+<option value="536" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty 6: Modern Warfare 2</option>
+<option value="538" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty 6: Code Section</option>
+<option value="574" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty 6: alterIWnet</option>
+<option value="627" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Source Code</option>
+<option value="628" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Tutorials</option>
+<option value="563" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Black Ops</option>
+<option value="575" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Modern Warfare 3</option>
+<option value="631" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Source Code</option>
+<option value="632" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Tutorials</option>
+<option value="593" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Black Ops 2</option>
+<option value="678" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Black Ops 3</option>
+<option value="656" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Ghosts</option>
+<option value="658" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Source Code</option>
+<option value="659" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Tutorials</option>
+<option value="669" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Advanced Warfare</option>
+<option value="723" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Black Ops 4</option>
+<option value="731" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Modern Warfare</option>
+<option value="736" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Black Ops Cold War</option>
+<option value="740" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Vanguard</option>
+<option value="743" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Modern Warfare II</option>
+<option value="751" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Modern Warfare III</option>
+<option value="761" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Black Ops 6</option>
+<option value="768" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Call of Duty: Black Ops 7</option>
+<option value="500" class="fjdpth1" >&nbsp; &nbsp;  Combat Arms</option>
+<option value="629" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Source Code</option>
+<option value="630" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Tutorials</option>
+<option value="400" class="fjdpth1" >&nbsp; &nbsp;  Counter Strike</option>
+<option value="481" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  CounterStrike Source</option>
+<option value="482" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  CounterStrike 1.5, 1.6 and Mods</option>
+<option value="582" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Counterstrike Global Offensive</option>
+<option value="705" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  CS:GO Releases</option>
+<option value="744" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Counter-Strike 2</option>
+<option value="745" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Counter-Strike 2 Releases</option>
+<option value="595" class="fjdpth1" >&nbsp; &nbsp;  Crysis Series</option>
+<option value="596" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Crysis</option>
+<option value="597" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Crysis 2</option>
+<option value="598" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Crysis 3</option>
+<option value="451" class="fjdpth1" >&nbsp; &nbsp;  Day of Defeat</option>
+<option value="757" class="fjdpth1" >&nbsp; &nbsp;  Deadlock</option>
+<option value="716" class="fjdpth1" >&nbsp; &nbsp;  Escape from Tarkov</option>
+<option value="195" class="fjdpth1" >&nbsp; &nbsp;  FEAR</option>
+<option value="91" class="fjdpth1" >&nbsp; &nbsp;  Far Cry</option>
+<option value="502" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Far Cry 2</option>
+<option value="677" class="fjdpth1" >&nbsp; &nbsp;  Grand Theft Auto V</option>
+<option value="715" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Alternative Online Mods</option>
+<option value="670" class="fjdpth1" >&nbsp; &nbsp;  H1Z1</option>
+<option value="62" class="fjdpth1" >&nbsp; &nbsp;  Halo</option>
+<option value="755" class="fjdpth1" >&nbsp; &nbsp;  HELLDIVERS 2</option>
+<option value="89" class="fjdpth1" >&nbsp; &nbsp;  Joint Operations &amp; DFX</option>
+<option value="763" class="fjdpth1" >&nbsp; &nbsp;  Marvel Rivals</option>
+<option value="17" class="fjdpth1" >&nbsp; &nbsp;  Medal Of Honor Series</option>
+<option value="32" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Allied Assault</option>
+<option value="494" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Educational\Informational</option>
+<option value="30" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Breakthrough</option>
+<option value="31" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  SpearHead</option>
+<option value="553" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Medal of Honor 2010</option>
+<option value="591" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Medal of Honor: Warfighter</option>
+<option value="524" class="fjdpth1" >&nbsp; &nbsp;  Operation 7</option>
+<option value="683" class="fjdpth1" >&nbsp; &nbsp;  Overwatch</option>
+<option value="696" class="fjdpth1" >&nbsp; &nbsp;  Paladins</option>
+<option value="754" class="fjdpth1" >&nbsp; &nbsp;  Palworld</option>
+<option value="654" class="fjdpth1" >&nbsp; &nbsp;  Payday 2</option>
+<option value="668" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Payday: The Heist</option>
+<option value="750" class="fjdpth1" >&nbsp; &nbsp;  Payday 3</option>
+<option value="592" class="fjdpth1" >&nbsp; &nbsp;  PlanetSide 2</option>
+<option value="20" class="fjdpth1" >&nbsp; &nbsp;  Quake Series</option>
+<option value="352" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Coding Section</option>
+<option value="41" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Quake 1 - 4</option>
+<option value="42" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Quake 3 - 4 Mods</option>
+<option value="508" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Quake Live</option>
+<option value="706" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Quake Champions</option>
+<option value="701" class="fjdpth1" >&nbsp; &nbsp;  Rainbow Six Siege</option>
+<option value="714" class="fjdpth1" >&nbsp; &nbsp;  Radical Heights</option>
+<option value="729" class="fjdpth1" >&nbsp; &nbsp;  Red Dead Redemption 2</option>
+<option value="661" class="fjdpth1" >&nbsp; &nbsp;  Rust</option>
+<option value="711" class="fjdpth1" >&nbsp; &nbsp;  Rules of Survival</option>
+<option value="712" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  RoS Releases</option>
+<option value="730" class="fjdpth1" >&nbsp; &nbsp;  Sea of Thieves</option>
+<option value="737" class="fjdpth1" >&nbsp; &nbsp;  Splitgate</option>
+<option value="680" class="fjdpth1" >&nbsp; &nbsp;  Star Wars Battlefront</option>
+<option value="708" class="fjdpth1" >&nbsp; &nbsp;  Star Wars Battlefront 2</option>
+<option value="531" class="fjdpth1" >&nbsp; &nbsp;  Sudden Attack</option>
+<option value="183" class="fjdpth1" >&nbsp; &nbsp;  Swat 4</option>
+<option value="666" class="fjdpth1" >&nbsp; &nbsp;  Titanfall</option>
+<option value="487" class="fjdpth1" >&nbsp; &nbsp;  Team Fortress 2</option>
+<option value="635" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Source Code</option>
+<option value="636" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Tutorials</option>
+<option value="752" class="fjdpth1" >&nbsp; &nbsp;  THE FINALS</option>
+<option value="690" class="fjdpth1" >&nbsp; &nbsp;  Tom Clancy's The Division</option>
+<option value="527" class="fjdpth1" >&nbsp; &nbsp;  Unreal Tournament</option>
+<option value="528" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  UT 99</option>
+<option value="529" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  UT 2K4</option>
+<option value="530" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  UT 3</option>
+<option value="568" class="fjdpth1" >&nbsp; &nbsp;  War Inc</option>
+<option value="457" class="fjdpth1" >&nbsp; &nbsp;  War Rock</option>
+<option value="771" class="fjdpth1" >&nbsp; &nbsp;  Wardogs</option>
+<option value="671" class="fjdpth1" >&nbsp; &nbsp;  Warface</option>
+<option value="756" class="fjdpth1" >&nbsp; &nbsp;  xDefiant</option>
+<option value="217" class="fjdpth1" >&nbsp; &nbsp;  Other FPS Games</option>
+<option value="541" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Alien vs Predator</option>
+<option value="747" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  BattleBit Remastered</option>
+<option value="252" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Black Hawk Down</option>
+<option value="633" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Source Code</option>
+<option value="634" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Tutorials</option>
+<option value="746" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Combat Master</option>
+<option value="489" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  ET: Quake Wars</option>
+<option value="748" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Farlight 84</option>
+<option value="496" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Frontlines: FOW</option>
+<option value="697" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Garry's Mod</option>
+<option value="358" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Ghost Recon</option>
+<option value="398" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Half Life</option>
+<option value="698" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Insurgency</option>
+<option value="27" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Raven Shield</option>
+<option value="722" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Ring of Elysium</option>
+<option value="542" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  RTCW Series</option>
+<option value="29" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Return To Castle Wolfenstein</option>
+<option value="520" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Return To Castle Wolfenstein 2</option>
+<option value="720" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Scum</option>
+<option value="21" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Soldier Of Fortune 2</option>
+<option value="59" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Star Wars Jedi Knight</option>
+<option value="49" class="fjdpth0" > MMO and Strategy Games</option>
+<option value="734" class="fjdpth1" >&nbsp; &nbsp;  Among Us</option>
+<option value="33" class="fjdpth1" >&nbsp; &nbsp;  Command &amp; Conquer Series</option>
+<option value="34" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Generals and Zero Hour</option>
+<option value="35" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Renegade</option>
+<option value="505" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Red Alert 3</option>
+<option value="475" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Tiberium Wars</option>
+<option value="548" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Command and Conquer 4</option>
+<option value="36" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Other</option>
+<option value="50" class="fjdpth1" >&nbsp; &nbsp;  Diablo Series</option>
+<option value="679" class="fjdpth1" >&nbsp; &nbsp;  Elite: Dangerous</option>
+<option value="742" class="fjdpth1" >&nbsp; &nbsp;  Genshin Impact</option>
+<option value="477" class="fjdpth1" >&nbsp; &nbsp;  Guild Wars</option>
+<option value="590" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Guild Wars 2</option>
+<option value="69" class="fjdpth1" >&nbsp; &nbsp;  Gunbound</option>
+<option value="449" class="fjdpth1" >&nbsp; &nbsp;  GunZ</option>
+<option value="588" class="fjdpth1" >&nbsp; &nbsp;  Infestation Survivor Stories Series</option>
+<option value="686" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Infestation Survivor Stories: Classic</option>
+<option value="637" class="fjdpth3" >&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  ISS Emulators</option>
+<option value="689" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Infestation Survivor Stories: Aftermath</option>
+<option value="688" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Infestation Survivor Stories: NewZ</option>
+<option value="687" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Infestation Survivor Stories: World</option>
+<option value="594" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  ISS Coding</option>
+<option value="753" class="fjdpth1" >&nbsp; &nbsp;  Lethal Company</option>
+<option value="218" class="fjdpth1" >&nbsp; &nbsp;  Maple Story</option>
+<option value="692" class="fjdpth1" >&nbsp; &nbsp;  Minecraft</option>
+<option value="749" class="fjdpth1" >&nbsp; &nbsp;  Palia</option>
+<option value="735" class="fjdpth1" >&nbsp; &nbsp;  Phasmophobia</option>
+<option value="739" class="fjdpth1" >&nbsp; &nbsp;  New World</option>
+<option value="58" class="fjdpth1" >&nbsp; &nbsp;  Ragnarok</option>
+<option value="770" class="fjdpth1" >&nbsp; &nbsp;  Roblox</option>
+<option value="450" class="fjdpth1" >&nbsp; &nbsp;  RuneScape</option>
+<option value="741" class="fjdpth1" >&nbsp; &nbsp;  Tower of Fantasy</option>
+<option value="556" class="fjdpth1" >&nbsp; &nbsp;  Transformice</option>
+<option value="168" class="fjdpth1" >&nbsp; &nbsp;  World of Warcraft</option>
+<option value="207" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Wow Exploits Guides</option>
+<option value="205" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Wow Hacks and Bots</option>
+<option value="55" class="fjdpth1" >&nbsp; &nbsp;  Other MMORPG and Strategy</option>
+<option value="767" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Age of Empires</option>
+<option value="625" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Neverwinter</option>
+<option value="455" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Rakion</option>
+<option value="430" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  SilkRoad</option>
+<option value="61" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  WarCraft 3</option>
+<option value="509" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Warhammer</option>
+<option value="3" class="fjdpth0" > Anti-Cheat Software &amp; Programming</option>
+<option value="255" class="fjdpth1" >&nbsp; &nbsp;  General Programming and Reversing</option>
+<option value="493" class="fjdpth1" >&nbsp; &nbsp;  Programming for Beginners</option>
+<option value="185" class="fjsel" selected="selected">&nbsp; &nbsp;  Anti-Cheat Research</option>
+<option value="257" class="fjdpth1" >&nbsp; &nbsp;  Assembly</option>
+<option value="263" class="fjdpth1" >&nbsp; &nbsp;  C and C++</option>
+<option value="543" class="fjdpth1" >&nbsp; &nbsp;  C#</option>
+<option value="681" class="fjdpth1" >&nbsp; &nbsp;  Game Development</option>
+<option value="728" class="fjdpth1" >&nbsp; &nbsp;  Rust (Language)</option>
+<option value="250" class="fjdpth1" >&nbsp; &nbsp;  Direct3D</option>
+<option value="453" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  D3D Tutorials and Source</option>
+<option value="516" class="fjdpth1" >&nbsp; &nbsp;  Game Engine Programming</option>
+<option value="519" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Quake 3 and 4</option>
+<option value="550" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  FrostBite</option>
+<option value="587" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Source Engine</option>
+<option value="517" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Unreal Engine 2</option>
+<option value="518" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Unreal Engine 3</option>
+<option value="702" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Unreal Engine 4</option>
+<option value="725" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Unity</option>
+<option value="251" class="fjdpth1" >&nbsp; &nbsp;  OpenGL</option>
+<option value="454" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  OGL Tutorials and Source</option>
+<option value="269" class="fjdpth1" >&nbsp; &nbsp;  VB.NET</option>
+<option value="289" class="fjdpth1" >&nbsp; &nbsp;  Web and Scripting</option>
+<option value="353" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  mIRC</option>
+<option value="295" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  HTML</option>
+<option value="307" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  PHP</option>
+<option value="581" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Java</option>
+<option value="300" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Javascript</option>
+<option value="612" class="fjdpth0" > Other Gaming</option>
+<option value="710" class="fjdpth1" >&nbsp; &nbsp;  Other Games</option>
+<option value="248" class="fjdpth1" >&nbsp; &nbsp;  Console Gaming</option>
+<option value="236" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  XBOX</option>
+<option value="240" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  PlayStation</option>
+<option value="244" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Nintendo</option>
+<option value="709" class="fjdpth1" >&nbsp; &nbsp;  Smart Devices</option>
+<option value="613" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  Android</option>
+<option value="614" class="fjdpth2" >&nbsp; &nbsp; &nbsp; &nbsp;  iOS</option>
+<option value="504" class="fjdpth0" > Hardware and Software</option>
+<option value="498" class="fjdpth1" >&nbsp; &nbsp;  PC Hardware</option>
+<option value="499" class="fjdpth1" >&nbsp; &nbsp;  PC Software</option>
+<option value="604" class="fjdpth1" >&nbsp; &nbsp;  Other Hardware</option>
+<option value="605" class="fjdpth1" >&nbsp; &nbsp;  Other Software</option>
+<option value="606" class="fjdpth0" > Graphic Design</option>
+<option value="171" class="fjdpth1" >&nbsp; &nbsp;  General Graphics</option>
+<option value="607" class="fjdpth1" >&nbsp; &nbsp;  Signatures and Avatars</option>
+<option value="610" class="fjdpth1" >&nbsp; &nbsp;  Wallpapers</option>
+<option value="758" class="fjdpth0" > Single Player Cheats</option>
+<option value="759" class="fjdpth1" >&nbsp; &nbsp;  Cheat Engine Tables</option>
+<option value="764" class="fjdpth1" >&nbsp; &nbsp;  Cheat Engine Support</option>
+<option value="762" class="fjdpth1" >&nbsp; &nbsp;  Other Single Player Games</option>
+
+		</optgroup>
+		
+	</select><input type="submit" class="button" value="Go"  />
+	</form>
+</div>
+		
+	</td>
+</tr>
+</table>
+<!-- / forum rules & forum jump -->
+
+
+
+<br>
+<div class="smallfont" style="text-align: left;">
+  All times are GMT. The time now is <span class="time">04:45 PM</span>.
+  <br>
+  Copyright &copy;2000-2026, Unknowncheats™
+</div>
+
+
+		</div>
+	</div>
+</div>
+
+<!-- / close content container -->
+<!-- /content area table -->
+
+<form action="https://www.unknowncheats.me/forum/index.php" method="get" style="clear:left">
+
+<table cellpadding="6" cellspacing="0" class="page" style="width: 100%; border: 0; text-align: center;">
+<tr>
+	
+	
+
+<td class="tfoot" style="text-align: right; width: 100%;">
+<div class="smallfont">
+<strong>
+
+<script>var toggle_dark_theme = function() {
+	var f = function( v ) { return 'darktheme_enabled=' + v + ';path=/forum/;Expires=31 Dec 2029 23:59:59 GMT"'; };
+	if ( fetch_cookie( "darktheme_enabled" ) === "0" || fetch_cookie( "darktheme_enabled" ) === null ) document.cookie = f( '1' );
+	else document.cookie = f( '0' );
+	window.location.reload();
+};</script>
+
+<a href="https://www.unknowncheats.me/forum/tou.html#dmca" target="_blank" rel="noopener noreferrer">DMCA</a> 
+
+
+
+<br>
+<a href="https://www.unknowncheats.me/forum/tou.html" target="_blank">Terms of Use</a> - <a href="https://www.unknowncheats.me/forum/pp.html" target="_blank">Privacy Policy</a> - <a rel="nofollow" href="https://www.unknowncheats.me/forum/faq.php?faq=vb_faq#faq_rules" target="_blank">Forum Rules</a>
+
+</strong>
+
+</div>
+</td>
+
+</tr>
+</table>
+<!-- <center>Copyright &copy;2000-2025, Unknowncheats™</center> -->
+
+<div class="smallfont" style="opacity: 0; text-align: center;">
+	<!-- Do not remove cronimage or your scheduled tasks will cease to function -->
+	
+	<!-- Do not remove cronimage or your scheduled tasks will cease to function -->
+</div>
+</form>
+
+
+
+<script>
+<!--
+	vBulletin_init();
+//-->
+</script>
+
+<script type="text/javascript">
+var seq = [38, 38, 40, 40, 37, 39, 37, 39, 66, 65], cur = 0, banners = [
+	["halloween_2015.png", "halloween_2015_right.png"],
+	["banner42.png", "b4rep.png"],
+	["forum_header_halloween.gif", "halloween_top_x.jpg"],
+	["xmas_2011.png", "xmas_2011_fade.png"],
+	["xmas_2014.png", "xmas_2014_fade.png"],
+	["uc_halloween_banner_2014_2.png", "uc_halloween_banner_2014_repeat3.jpg"],
+	["feck_header.jpg", "feck_top_x.jpg"],
+	["xmas_2012.png", "xmas_2012_fade.png"],
+	["uc_summer2015banner.png", "uc_summer2015banner_x.png"],
+	["xmas_2015.png", "xmas_2015_fade.png"],
+    ["summer_2022_2.png", "summer_2022_2_x.png"],
+    ["halloween2020.jpg", "halloween2020fade.jpg"]
+], BASE_PATH = "/forum/ambience/misc/custom_headers/";
+document.addEventListener("keyup", function(e) {
+	if (e.keyCode == seq[cur]) {
+		if (++cur == seq.length) {
+			cur = 0;
+			var e = document.getElementsByTagName("img"),
+				banner = banners[Math.floor(banners.length * Math.random())];
+			e[0].src = BASE_PATH + banner[0];
+			if (banner[1])
+				e[1].src = BASE_PATH + banner[1];
+		}
+	} else cur = 0;
+});
+</script>
+<script type="text/javascript">(function(){if(typeof jQuery=="undefined"){var jqscript=document.createElement("script");jqscript.src="https://www.unknowncheats.me/forum/clientscript/jquery.js";jqscript.type="text/javascript";document.head.appendChild(jqscript);}})();</script>
+<script>window.__CF$cv$params={r:'a55d54b7cd33985a',t:'MTc5Mzg5NzE0OA==',u:'01a1ac9a31fa74b9b54fcdbca9b0e23e',ut:'.QvP6307mRtuttmK1YsC8s3QO10OVpt0xr1z9W4C3hI-1793897148-1.2.1.1-rkyJlS50lVNulX1mTJeF_nE0iz8fqQxe5Vc8im6cYapzOuVpo5jAQZcWkpoUdvq44csa2NpkSevJqkn4jWoh6nqXsNjNx5a.mfxgQgog.1U',i:60};(function(){if(!document.body)return;var l=window.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/precursor/main.js?ray=a55d54b7cd33985a',s=document.createElement('script');s.src=o?new URL(u,o).href:u;document.head.appendChild(s);})();</script></body>
+</html>

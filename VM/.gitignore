@@ -1,0 +1,6 @@
+vm/
+iso/
+artifacts/
+symbols/
+.opencode/node_modules/
+tests/examples/klabsample/build/

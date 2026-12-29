@@ -1,0 +1,24 @@
+# nom|url  (versions épinglées le 2026-11-09)
+uv.zip|https://github.com/astral-sh/uv/releases/download/0.13.7/uv-x86_64-pc-windows-msvc.zip
+jdk.zip|https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13%2B9/OpenJDK21U-jdk_x64_windows_hotspot_21.0.13_9.zip
+ghidra.zip|https://github.com/NationalSecurityAgency/ghidra/releases/download/Ghidra_12.2_build/ghidra_12.2_PUBLIC_20261016.zip
+radare2.zip|https://github.com/radareorg/radare2/releases/download/6.2.6/radare2-6.2.6-w64.zip
+r2ghidra.zip|https://github.com/radareorg/r2ghidra/releases/download/6.2.6/r2ghidra-6.2.6-w64.zip
+r2ghidra_sleigh.zip|https://github.com/radareorg/r2ghidra/releases/download/6.2.6/r2ghidra_sleigh-6.2.6.zip
+r2mcp.zip|https://github.com/radareorg/radare2-mcp/releases/download/1.9.0/r2mcp-windows.zip
+jadx.zip|https://github.com/skylot/jadx/releases/download/v1.5.6/jadx-1.5.6.zip
+apktool.jar|https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar
+vineflower.jar|https://github.com/Vineflower/vineflower/releases/download/1.12.0/vineflower-1.12.0.jar
+die.zip|https://github.com/horsicq/DIE-engine/releases/download/4.0.0/die_win64_4.0.0.zip
+capa.zip|https://github.com/mandiant/capa/releases/download/v10.0.0/capa-v10.0.0-windows.zip
+floss.zip|https://github.com/mandiant/flare-floss/releases/download/v3.2.0/floss-v3.2.0-windows.zip
+yara-x.zip|https://github.com/VirusTotal/yara-x/releases/download/v1.23.0/yara-x-v1.23.0-x86_64-pc-windows-msvc.zip
+llvm-mingw.zip|https://github.com/mstorsjo/llvm-mingw/releases/download/20261104/llvm-mingw-20261104-ucrt-x86_64.zip
+cmake.zip|https://github.com/Kitware/CMake/releases/download/v4.4.5/cmake-4.4.5-windows-x86_64.zip
+ninja.zip|https://github.com/ninja-build/ninja/releases/download/v1.13.2/ninja-win.zip
+objdiff-cli.exe|https://github.com/encounter/objdiff/releases/download/v3.8.3/objdiff-cli-windows-x86_64.exe
+upx.zip|https://github.com/upx/upx/releases/download/v5.3.0/upx-5.3.0-win64.zip
+x64dbg.zip|https://github.com/x64dbg/x64dbg/releases/download/2026.05.27/snapshot_2026-05-27_12-11.zip
+nasm.zip|https://www.nasm.us/pub/nasm/releasebuilds/3.02/win64/nasm-3.02-win64.zip
+x64dbg-mcp.zip|https://github.com/duty1g/x64dbg-mcp-server/releases/download/v1.7/x64dbg-MCP-Server-v1.7.zip
+dotnet-sdk.zip|https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.403/dotnet-sdk-10.0.403-win-x64.zip

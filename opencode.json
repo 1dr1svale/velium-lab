@@ -1,0 +1,92 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "reverse",
+  "mcp": {
+    "timeout": {
+      "startup": 180000,
+      "execution": 900000
+    },
+    "servers": {
+      "ghidra": {
+        "type": "local",
+        "command": [
+          "Tools/venvs/mcp-ghidra/Scripts/pyghidra-mcp.exe",
+          "--transport",
+          "stdio",
+          "--project-path",
+          "Workspace/ghidra-projects/mcp",
+          "--project-name",
+          "lab"
+        ],
+        "timeout": {
+          "startup": 180000,
+          "catalog": 60000,
+          "execution": 900000
+        },
+        "environment": {
+          "GHIDRA_INSTALL_DIR": "Tools/ghidra",
+          "JAVA_HOME": "Tools/jdk"
+        }
+      },
+      "radare2": {
+        "type": "local",
+        "command": [
+          "Tools/radare2/bin/r2mcp.exe",
+          "-d",
+          "pdg"
+        ],
+        "timeout": {
+          "execution": 600000
+        },
+        "environment": {
+          "SLEIGHHOME": "Tools/radare2/share/r2ghidra_sleigh"
+        }
+      },
+      "frida": {
+        "type": "local",
+        "command": [
+          "Tools/venvs/mcp-frida/Scripts/frida-mcp.exe"
+        ]
+      },
+      "x64dbg": {
+        "type": "remote",
+        "url": "http://127.0.0.1:9094/",
+        "headers": {
+          "Authorization": "Bearer {env:X64DBG_MCP_TOKEN}"
+        },
+        "oauth": false,
+        "timeout": {
+          "startup": 5000,
+          "execution": 120000
+        }
+      },
+      "x32dbg": {
+        "type": "remote",
+        "url": "http://127.0.0.1:9095/",
+        "headers": {
+          "Authorization": "Bearer {env:X32DBG_MCP_TOKEN}"
+        },
+        "oauth": false,
+        "timeout": {
+          "startup": 5000,
+          "execution": 120000
+        }
+      },
+      "unknowncheats": {
+        "type": "local",
+        "command": [
+          "Tools/venvs/mcp-uc/Scripts/python.exe",
+          "Integrations/uc-mcp/server.py"
+        ],
+        "timeout": {
+          "startup": 60000,
+          "execution": 600000
+        },
+        "environment": {
+          "UC_DATA_DIR": "Integrations/uc-mcp/data",
+          "PYTHONIOENCODING": "utf-8"
+        }
+      }
+    }
+  }
+}

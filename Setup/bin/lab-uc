@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# UnknownCheats (uc-mcp) :  lab-uc login | login-persistent | import-cookies | test
+LAB="$(cd "$(dirname "$0")/../.." && pwd)"
+. "$LAB/env.sh"
+UC="$LAB/Integrations/uc-mcp"
+PY="$LAB/Tools/venvs/mcp-uc/Scripts/python.exe"
+export UC_DATA_DIR="$UC/data" PYTHONIOENCODING=utf-8
+cd "$UC" || exit 1
+case "$1" in
+  login)            shift; exec "$PY" login.py "$@" ;;
+  login-persistent) shift; exec "$PY" login_persistent.py "$@" ;;
+  import-cookies)   shift; exec "$PY" import_cookies.py "$@" ;;
+  test)             shift; exec "$PY" -m pytest tests -q "$@" ;;
+  *) echo "usage : lab-uc login | login-persistent | import-cookies | test"; exit 2 ;;
+esac
