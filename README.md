@@ -1,3 +1,24 @@
+# Velium Reverse Engineering Lab
+
+Velium is an open-source, AI-powered Reverse Engineering Lab for binary analysis, decompilation, disassembly, debugging, program analysis, and software inspection — built around a modular toolchain with automated workflows, specialized AI agents, and extensible integrations.
+
+## Velium Core (Python package)
+
+A stdlib-only analysis engine lives in `src/velium/`:
+
+```bash
+pip install -e .
+velium analyze sample.exe --json
+velium tools        # detect Ghidra, radare2, Frida, angr, Unicorn, DIE, FLOSS, capa, YARA-X, UPX...
+velium report sample.exe --out Reports --format md,json,html --ai
+```
+
+Features: PE/ELF/Mach-O/.NET parsing, SHA-256 hashing, sections/imports/exports/dependencies, ASCII+UTF-16 strings, packer/compiler hints, binary comparison, workspace/project management with history, evidence-based AI roles (architect/researcher/auditor/reporter), Markdown/JSON/HTML reporting. See `docs/ARCHITECTURE.md`, `docs/USAGE.md`, `docs/INSTALLATION.md`, `docs/TOOLCHAIN.md`.
+
+Tests: `PYTHONPATH=src python3 -m pytest tests/ -q` (15 tests, synthetic fixtures).
+
+---
+
 # Reverse Engineering Lab
 
 A self-contained workstation for analyzing, decompiling, debugging and recompiling

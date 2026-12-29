@@ -1,0 +1,11 @@
+{
+  "tools_dir": "Tools",
+  "workspace_dir": "Workspace",
+  "projects_dir": "Projects",
+  "reports_dir": "Reports",
+  "analysis_timeout_seconds": 120,
+  "max_file_size_bytes": 536870912,
+  "ai_provider": "none",
+  "ai_model": "",
+  "tool_paths": {}
+}

@@ -1,0 +1,5 @@
+# Core Velium has ZERO required dependencies (Python stdlib only).
+# Optional external RE tools are detected at runtime, never required:
+# Ghidra, radare2, x64dbg, Frida, angr, Unicorn, Detect It Easy, FLOSS, capa, YARA-X, UPX
+# Dev only:
+# pytest
